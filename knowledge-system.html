@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《人力资源管理》知识体系 | 北京物资学院</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h3 {
+            font-size: 1.3rem;
+            color: #34495e;
+            margin: 20px 0 15px 0;
+            padding-left: 15px;
+            border-left: 4px solid #3498db;
+        }
+
+        .knowledge-list {
+            list-style: none;
+        }
+
+        .knowledge-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid #3498db;
+            transition: all 0.3s ease;
+        }
+
+        .knowledge-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .knowledge-item h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .knowledge-item p {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .type-badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .type-traditional {
+            background: #e8f5e8;
+            color: #27ae60;
+        }
+
+        .type-digital {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .type-fusion {
+            background: #fff3e0;
+            color: #f57c00;
+        }
+
+        .chapter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .chapter-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .chapter-card:hover {
+            border-color: #3498db;
+            transform: translateY(-2px);
+        }
+
+        .chapter-card h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .chapter-card ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .chapter-card li {
+            padding: 5px 0;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .detail-links {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .detail-links h2 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .detail-link-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: white;
+        }
+
+        .detail-link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .detail-link-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .detail-link-card p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+
+        .detail-link-card .stats-mini {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .stat-mini {
+            text-align: center;
+        }
+
+        .stat-mini-number {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .stat-mini-label {
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+
+        .footer {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>《人力资源管理》知识体系</h1>
+            <p>基于传统人力资源管理理论与数字时代创新实践的知识体系梳理</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">137</div>
+                    <div class="stat-label">总知识点</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">55</div>
+                    <div class="stat-label">核心知识点</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">82</div>
+                    <div class="stat-label">数字HR知识点</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">知识类型</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-links">
+            <h2>📖 详细内容查看</h2>
+            <div class="links-grid">
+                <a href="./课件资源/研究报告/digital-knowledge.html" class="detail-link-card">
+                    <h3>💻 数字HR知识点详情</h3>
+                    <p>查看82个数字人力资源管理核心知识点的完整梳理，包括掌握程度分类和详细说明</p>
+                    <div class="stats-mini">
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">82</div>
+                            <div class="stat-mini-label">知识点</div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">9</div>
+                            <div class="stat-mini-label">章节</div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">3</div>
+                            <div class="stat-mini-label">掌握程度</div>
+                        </div>
+                    </div>
+                </a>
+                <a href="./课件资源/研究报告/traditional-knowledge.html" class="detail-link-card">
+                    <h3>🏛️ 传统HR教学单元</h3>
+                    <p>查看七大教学单元的详细内容，包括主要内容、知识要求、教学重点和难点</p>
+                    <div class="stats-mini">
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">7</div>
+                            <div class="stat-mini-label">教学单元</div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">35+</div>
+                            <div class="stat-mini-label">知识点</div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-number">4</div>
+                            <div class="stat-mini-label">学习维度</div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>📚 知识体系概览</h2>
+                <p style="margin-bottom: 20px; line-height: 1.6; color: #555;">
+                    本知识体系整合了传统人力资源管理理论与数字时代创新实践，形成了涵盖基础理论、实践应用和前沿发展的完整知识框架。
+                </p>
+                
+                <h3>🏛️ 传统人力资源管理</h3>
+                <ul class="knowledge-list">
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>人力资源基础概念</h4>
+                        <p>人力资源定义、特点、5P模型、HRM与人事管理区别</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>人力资源规划</h4>
+                        <p>规划概念、需求预测、供给预测、规划编制方法</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>工作分析</h4>
+                        <p>工作分析方法、工作评价、工作说明书编制</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>招聘与配置</h4>
+                        <p>招聘流程、筛选方法、面试技巧、组织筛选标准</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>培训与开发</h4>
+                        <p>培训系统、方案设计、培训评估、课程设计</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>绩效管理</h4>
+                        <p>绩效考评方法、绩效面谈、绩效管理流程</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-traditional">传统理论</span>
+                        <h4>薪酬管理</h4>
+                        <p>薪酬设计、内部公平性、外部公平性、能力薪酬、绩效薪酬</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>💻 数字人力资源管理</h2>
+                <p style="margin-bottom: 20px; line-height: 1.6; color: #555;">
+                    数字时代背景下的人力资源管理创新，涵盖数字化转型、数字技术应用和新兴管理模式。
+                </p>
+                
+                <h3>🔄 数字化转型</h3>
+                <ul class="knowledge-list">
+                    <li class="knowledge-item">
+                        <span class="type-badge type-digital">数字技术</span>
+                        <h4>数字HRM时代特性</h4>
+                        <p>劳务众包、ABCD技术、员工体验管理机制</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-digital">数字技术</span>
+                        <h4>HRM数字化转型</h4>
+                        <p>转型条件、策略、数字化运营模式、数据智能平台</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-digital">数字技术</span>
+                        <h4>数字人才治理</h4>
+                        <p>数字化人才定义、数字能力、数字化人才管理</p>
+                    </li>
+                </ul>
+
+                <h3>🚀 数字技术应用</h3>
+                <ul class="knowledge-list">
+                    <li class="knowledge-item">
+                        <span class="type-badge type-fusion">融合应用</span>
+                        <h4>数字赋能招聘</h4>
+                        <p>主动配置、精准选拔、快速入职、人才画像</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-fusion">融合应用</span>
+                        <h4>数字赋能培训</h4>
+                        <p>VR/AR培训、混合式培训、主动学习空间</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-fusion">融合应用</span>
+                        <h4>数字赋能绩效</h4>
+                        <p>OKR方法、算法管理、大数据应用、区块链技术</p>
+                    </li>
+                    <li class="knowledge-item">
+                        <span class="type-badge type-fusion">融合应用</span>
+                        <h4>数字赋能激励</h4>
+                        <p>游戏化激励、平台企业薪酬、云端导向管理</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📖 八大知识模块</h2>
+            <div class="chapter-grid">
+                <div class="chapter-card">
+                    <h4>第一章：总论与转型</h4>
+                    <ul>
+                        <li>HRM基础认知</li>
+                        <li>数字HRM概论</li>
+                        <li>HRM数字化转型</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第二章：工作分析与设计</h4>
+                    <ul>
+                        <li>传统工作分析</li>
+                        <li>数字时代工作设计</li>
+                        <li>远程办公与AI参与</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第三章：规划与人才治理</h4>
+                    <ul>
+                        <li>传统人力资源规划</li>
+                        <li>数字赋能规划</li>
+                        <li>数字人才治理</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第四章：招聘与甄选</h4>
+                    <ul>
+                        <li>传统招聘与甄选</li>
+                        <li>数字赋能招聘</li>
+                        <li>数字经济影响</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第五章：培训与开发</h4>
+                    <ul>
+                        <li>传统培训与开发</li>
+                        <li>数字赋能培训</li>
+                        <li>数字化培训系统</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第六章：绩效管理</h4>
+                    <ul>
+                        <li>传统绩效管理</li>
+                        <li>数字赋能绩效</li>
+                        <li>新兴方法与技术</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第七章：薪酬与激励</h4>
+                    <ul>
+                        <li>传统薪酬管理</li>
+                        <li>数字赋能激励</li>
+                        <li>数字化模式与创新</li>
+                    </ul>
+                </div>
+                <div class="chapter-card">
+                    <h4>第八章：专题与视角</h4>
+                    <ul>
+                        <li>多重观察视角</li>
+                        <li>道德、生涯与产业</li>
+                        <li>数字HRM服务业</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p style="color: #7f8c8d; margin-bottom: 15px;">
+                基于《人力资源管理》课程教学大纲与数字人力资源管理知识点总表整理
+            </p>
+            <a href="/know7/" class="back-button">← 返回知识图谱</a>
+        </div>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,4416 @@
+{
+  "metadata": {
+    "title": "hr-management-detailed知识图谱",
+    "version": "2.0.0",
+    "generated_at": "2025-09-18T17:11:39.323105",
+    "statistics": {
+      "total_nodes": 86,
+      "total_links": 73,
+      "layers": 3
+    }
+  },
+  "nodes": [
+    {
+      "id": "hrpillar_001",
+      "name": "HRBP（业务伙伴）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 1,
+      "knowledge_info": {
+        "knowledge_type": "HR三支柱",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "面向业务部门的一线人力资源角色，理解业务战略并以端到端的人才与组织方案促进业绩达成。",
+        "selection_reason": "三支柱核心之一：直接面向业务创造价值，形成闭环反馈与改进。"
+      },
+      "display_info": {
+        "color": "#ef4444",
+        "size": 24,
+        "icon": "book-open"
+      },
+      "chain_position": "前台/贴近业务 - 嵌入各事业部，连接业务目标与HR产品（绩效、激励、用工合规等）。",
+      "scale_trend": "大型与多业务线企业普遍采用；向“数据驱动+项目制”演进。",
+      "talent_demand": "商业洞察、组织诊断、复合型HR通才、项目管理、数据分析（人效、流失、供给率）。",
+      "regional_distribution": "适用于各区域事业群；常在一线业务集中区域配置高级HRBP。",
+      "major_companies": "广泛应用于互联网、制造、金融、医健等头部企业的事业群或BU。",
+      "development_trend": "从“人事接口人”升级为“组织与人才运营官”；强化定量化与变革管理能力。",
+      "policy_environment": "需遵循各地劳动用工法规、隐私与数据合规；推动用工合规在业务侧落地。",
+      "source": "HR三支柱经典实践与企业组织设计经验。",
+      "description": "面向业务的前台支柱，负责场景化落地与闭环反馈。"
+    },
+    {
+      "id": "hrpillar_002",
+      "name": "COE（专家中心）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 2,
+      "knowledge_info": {
+        "knowledge_type": "HR三支柱",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "公司级HR方法论与制度产品的产出端，沉淀最佳实践与工具库。",
+        "selection_reason": "三支柱核心之一：统一标准、提升专业深度与复用效率。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "book-open"
+      },
+      "chain_position": "中台/产品 - 设计绩效、薪酬、任职资格、梯队与学习发展等“人才产品”。",
+      "scale_trend": "在组织规模化与专业化分工中快速普及；强调“产品经理化”。",
+      "talent_demand": "薪酬绩效专家、组织发展与学习发展专家、雇主品牌与评鉴专家、数据建模与评估。",
+      "regional_distribution": "多设于总部或区域总部，向各地业务提供统一方案与迭代支持。",
+      "major_companies": "头部企业设多条COE线（C&B/OD/L&D/TA/ER等）。",
+      "development_trend": "模块产品化、平台化与指标化；引入AI评鉴、胜任力画像与人才市场化定价。",
+      "policy_environment": "结合公司治理与合规要求制定统一规则并监督执行。",
+      "source": "HR三支柱与人才管理产品化趋势。",
+      "description": "制度与方案“产研”中心，提供标准化人才产品。"
+    },
+    {
+      "id": "hrpillar_003",
+      "name": "SSC（共享服务中心）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 3,
+      "knowledge_info": {
+        "knowledge_type": "HR三支柱",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "以规模化、标准化、自动化方式交付人事事务与员工服务，追求成本、时效、准确与体验。",
+        "selection_reason": "三支柱核心之一：降本增效与体验提升的关键运营枢纽。"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 24,
+        "icon": "book-open"
+      },
+      "chain_position": "后台/交付 - 入转调离、薪酬社保、公积金、档案合同、考勤、工单与报表、HR系统运营。",
+      "scale_trend": "从“人工处理”向“自助门户+RPA+智能客服+数据中台”升级。",
+      "talent_demand": "流程与质量管理、系统与数据运营、客服与服务设计、RPA与自动化运维。",
+      "regional_distribution": "常在成本与人力资源供给优势区域集中设立；面向全公司服务。",
+      "major_companies": "各行业大型企业与集团化公司普遍建设SSC。",
+      "development_trend": "服务目录化与SLA治理；端到端流程可视化；一次解决率/准确率量化运营。",
+      "policy_environment": "严格遵循数据安全、薪税与用工法规，保障员工隐私与合规。",
+      "source": "企业共享服务建设与人力资源流程再造实践。",
+      "description": "事务交付中枢，以SLA与自动化驱动效率与体验。"
+    },
+    {
+      "id": "hrmodule_001",
+      "name": "人力资源规划",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 4,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "依据战略进行组织与人岗匹配、产能/编制/成本预测与结构优化的顶层规划。",
+        "selection_reason": "六模块之一：为人才供给与成本约束提供方向与边界。"
+      },
+      "display_info": {
+        "color": "#3b82f6",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "战略/前置 - 连接公司战略与组织人效，指导后续各模块运作。",
+      "scale_trend": "从年度静态规划转向滚动与情景化规划（HC、Skills、Cost）。",
+      "talent_demand": "组织设计、产能模型、财务理解、数据分析与情景推演。",
+      "regional_distribution": "总部主导，区域/BU配合落地。",
+      "major_companies": "各类中大型企业标配模块。",
+      "development_trend": "人效指标体系完善（人均产出、关键岗位供给率、负荷率）；技能画像与供需预测。",
+      "policy_environment": "遵循合规用工、编制与预算治理要求。",
+      "source": "人力资源管理六模块通行框架。",
+      "description": "顶层规划模块，决定供给、结构与成本边界。"
+    },
+    {
+      "id": "hrmodule_002",
+      "name": "招聘与配置",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 5,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "通过雇主品牌、渠道策略、甄选评估与内部流动，满足组织对人才的时点与质量需求。",
+        "selection_reason": "六模块之一：决定组织的“输入质量与速度”。"
+      },
+      "display_info": {
+        "color": "#06b6d4",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "供给/入口 - 连接外部劳动力市场与内部岗位需求。",
+      "scale_trend": "以数据驱动的全链路测评与体感优化；内推与人才库运营兴起。",
+      "talent_demand": "人才寻源、测评与结构化面试、流程与项目管理、招聘数据分析。",
+      "regional_distribution": "按业务重心配置招聘团队或RPO。",
+      "major_companies": "互联网、制造、金融等行业构建专职TA团队与校招/社招双通道。",
+      "development_trend": "AI寻源与能力画像；渠道ROI衡量；offer-join转化漏斗治理。",
+      "policy_environment": "遵守平等就业与反歧视、个人信息保护与背景核验合规。",
+      "source": "招聘管理与人才市场实践。",
+      "description": "人才入口模块，负责质量、时效与成本的平衡。"
+    },
+    {
+      "id": "hrmodule_003",
+      "name": "培训与开发（L&D）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 6,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "围绕岗位技能与领导力构建学习体系、盘点与培养梯队，支撑组织能力复利。",
+        "selection_reason": "六模块之一：提升岗位胜任力与干部供给。"
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "能力/中台 - 连接个人成长与组织能力建设。",
+      "scale_trend": "从课程化向“业务场景化+在岗赋能+数据闭环”升级。",
+      "talent_demand": "学习项目设计、课程开发、评估与数据化运营、教练与行动学习。",
+      "regional_distribution": "总部设体系，区域落地E2E训练营与教练机制。",
+      "major_companies": "建立企业大学/学院与梯队培养体系。",
+      "development_trend": "岗位技能地图与学习闭环（反应-学习-行为-业绩）；AI助教与个性化路径。",
+      "policy_environment": "培训安全与合规，学时与资格认证管理。",
+      "source": "学习发展与组织发展最佳实践。",
+      "description": "能力建设模块，锻造技能与梯队供给。"
+    },
+    {
+      "id": "hrmodule_004",
+      "name": "绩效管理",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 7,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "以目标与指标体系（OKR/KPI）、评价与校准、改进与结果应用驱动业务达成。",
+        "selection_reason": "六模块之一：实现战略对齐与过程增益。"
+      },
+      "display_info": {
+        "color": "#ef4444",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "驱动/闭环 - 将战略拆解为可执行与可评估的目标与过程。",
+      "scale_trend": "从“年终评”转向“季度/项目制+持续反馈”；引入同侪评议与校准会。",
+      "talent_demand": "指标设计与分解、评鉴与校准、教练式反馈、绩效改进方案。",
+      "regional_distribution": "公司级规则+业务级落地；HRBP组织校准与复盘。",
+      "major_companies": "逐步实现绩效与激励、晋升、培养等结果联动。",
+      "development_trend": "过程化数据与看板；聚焦成果与价值创造而非仅过程打分。",
+      "policy_environment": "绩效制度合规、公平与申诉机制。",
+      "source": "绩效治理与目标管理实践。",
+      "description": "目标-评估-改进闭环，连接激励与任用。"
+    },
+    {
+      "id": "hrmodule_005",
+      "name": "薪酬与福利（C&B）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 8,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "基于职位评估与市场定价构建薪级薪档、短长结合激励与福利体系，形成总包治理。",
+        "selection_reason": "六模块之一：保障外部竞争性与内部公平性的关键杠杆。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "激励/市场化 - 连接外部薪酬市场与内部公平效率。",
+      "scale_trend": "从“一刀切”向“分层分级+多元激励+长期主义”演进。",
+      "talent_demand": "职位评估、市场调研、激励方案设计、薪税与合规、预算与敏感性分析。",
+      "regional_distribution": "总部C&B统筹，各区域按市场差异调整结构与带宽。",
+      "major_companies": "建立年度调薪、奖金池、股权/长期激励与宽带薪酬。",
+      "development_trend": "从岗位薪到人岗技能薪；引入能力与价值锚点；强化pay-for-performance。",
+      "policy_environment": "个税与社保、公积金与薪税合规，信息安全与披露要求。",
+      "source": "薪酬管理与激励治理实践。",
+      "description": "总包治理核心，平衡公平、激励与成本。"
+    },
+    {
+      "id": "hrmodule_006",
+      "name": "劳动关系（用工合规/ER）",
+      "layer": 1,
+      "type": "knowledge",
+      "sequence": 9,
+      "knowledge_info": {
+        "knowledge_type": "HR六模块",
+        "difficulty_level": "3级 - 掌握",
+        "syllabus_ratio": "核心模块",
+        "application_scenarios": [
+          "企业人力资源管理",
+          "组织架构设计",
+          "人才管理体系构建"
+        ],
+        "prerequisite_knowledge": [
+          "管理学基础",
+          "组织行为学"
+        ],
+        "update_time": "2024",
+        "regional_adaptability": "全国通用",
+        "industry_penetration": "100%",
+        "audit_status": "审核通过 - 弓秀云"
+      },
+      "source_info": {
+        "primary_source": "HR三支柱六模块理论体系",
+        "definition_quote": "制定与执行用工政策、合同与规章，处理员工关系与争议，控制合规与声誉风险。",
+        "selection_reason": "六模块之一：稳定运营与合规底座，影响雇主品牌与成本。"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 22,
+        "icon": "book-open"
+      },
+      "chain_position": "风险/保障 - 连接法规要求与企业运营，维护组织秩序与员工权益。",
+      "scale_trend": "从“被动事务”转向“预防性机制+员工体验+风险画像”。",
+      "talent_demand": "劳动法与仲裁实务、政策解读、沟通与冲突管理、调查与证据治理。",
+      "regional_distribution": "依据各地法规差异设区域ER支持与案件处理机制。",
+      "major_companies": "建立员工申诉渠道、预警指标与合规普法体系。",
+      "development_trend": "人事合规数字化台账；情绪与舆情预警；文化与关怀并重。",
+      "policy_environment": "严格遵循劳动合同、社保、公积金、工作时间与休假、安全生产等法规。",
+      "source": "劳动关系管理与合规治理实践。",
+      "description": "合规与关系治理基座，预防与处置并重。"
+    },
+    {
+      "id": "job_001",
+      "name": "HRBP（人力资源业务合作伙伴）",
+      "layer": 2,
+      "type": "job",
+      "sequence": 1,
+      "job_info": {
+        "responsibilities": [
+          "深入了解业务部门需求，提供人力资源解决方案",
+          "协助业务部门制定人力资源规划和人才发展计划",
+          "参与招聘活动，筛选和推荐合适的人才",
+          "协助业务部门进行绩效管理和员工激励",
+          "关注员工发展和职业规划，提供支持和指导",
+          "处理员工关系问题，维护良好的工作氛围"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、计算机等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 业务敏感度 2. 沟通能力 3. 熟悉IT行业业务"
+          ]
+        },
+        "salary_range": "应届生：月薪 8000-10000 元 1-3 年经验：月薪 10000-15000 元 5 年以上经验：月薪 15000-25000 元",
+        "industry": "信息传输、软件和信息技术服务业",
+        "career_path": "HRBP → 高级 HRBP → HRBP 经理 → HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.2.1 - **原文引用:** “深入了解业务部门需求，提供人力资源解决方案”",
+        "selection_reason": "`核心层(综合得分:99分)。依据: 报告中描述为信息技术服务业的核心战略岗位(§4.2.1)，要求深入业务，是HR转型的关键方向，关联全部6个核心HR模块及战略思维。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_002",
+      "name": "人力资源专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 2,
+      "job_info": {
+        "responsibilities": [
+          "协助制定人力资源规划和招聘计划",
+          "执行招聘流程，筛选简历，组织面试",
+          "负责员工入职、离职、调动等手续办理",
+          "组织员工培训和职业发展活动",
+          "协助绩效管理和薪酬核算工作",
+          "维护员工关系，处理劳动争议"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、工商管理等相关专业",
+          "experience": "1-3年及以上",
+          "skills": [
+            "1. 熟悉HR流程与法规 2. 沟通与组织协调能力 3. 熟练使用办公软件和HRM系统"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "制造业",
+        "career_path": "人力资源专员 → 人力资源主管 → 人力资源经理 → 人力资源总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.1.1 - **原文引用:** “负责员工入职、离职、调动等手续办理”",
+        "selection_reason": "`核心层(综合得分:97分)。依据: 报告中描述为制造业最基础和全面的HR岗位(§4.1.1)，是所有HR职业路径的起点，且关联全部6个核心HR知识模块。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_003",
+      "name": "金融行业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 3,
+      "job_info": {
+        "responsibilities": [
+          "负责金融机构的人力资源规划和人才发展",
+          "制定招聘策略，招聘金融专业人才",
+          "设计和实施金融行业特色的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "设计具有市场竞争力的薪酬福利体系"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、金融学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉金融业务与人才需求 2. 风险与合规意识 3. 沟通与团队协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-13000 元 5 年以上经验：月薪 13000-25000 元",
+        "industry": "金融业",
+        "career_path": "金融行业 HR → 高级 HR → HR 经理 → HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.3.1 - **原文引用:** “处理金融行业特殊的员工关系问题”",
+        "selection_reason": "`核心层(综合得分:96分)。依据: 报告中针对核心行业“金融业”的通用HR岗位(§4.3.1)，强调行业特殊性（如风控合规），职责全面，薪资水平较高。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_004",
+      "name": "薪酬经理",
+      "layer": 2,
+      "type": "job",
+      "sequence": 4,
+      "job_info": {
+        "responsibilities": [
+          "负责金融机构的薪酬策略制定和实施",
+          "设计和优化薪酬体系，确保市场竞争力",
+          "管理薪酬预算和成本控制",
+          "参与股权激励计划的设计和实施",
+          "分析和评估薪酬数据，提供决策支持"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、金融学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 薪酬策略制定 2. 股权激励设计 3. 数据分析能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 8000-10000 元 1-3 年经验：月薪 10000-15000 元 5 年以上经验：月薪 15000-25000 元",
+        "industry": "金融业",
+        "career_path": "薪酬经理 → 高级薪酬经理 → 薪酬总监 → 人力资源总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.3.3 - **原文引用:** “参与股权激励计划的设计和实施”",
+        "selection_reason": "`核心层(综合得分:94分)。依据: 报告中HR核心职能的管理岗位(§4.3.3)，专业性强（薪酬、股权激励），对数据分析能力要求高，薪资和发展路径明晰。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_005",
+      "name": "薪酬福利分析师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 5,
+      "job_info": {
+        "responsibilities": [
+          "负责薪酬福利数据收集和分析",
+          "参与制定薪酬福利政策和方案",
+          "监控市场薪酬水平，提供薪酬调整建议",
+          "协助进行薪酬福利预算和成本控制",
+          "解答员工关于薪酬福利的疑问和问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、统计学等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 数据分析能力 2. 熟悉薪酬政策法规 3. 熟练使用Excel等工具"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-13000 元 5 年以上经验：月薪 13000-20000 元",
+        "industry": "信息传输、软件和信息技术服务业",
+        "career_path": "薪酬福利分析师 → 薪酬福利主管 → 薪酬福利经理 → 薪酬福利总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.2.3 - **原文引用:** “监控市场薪酬水平，提供薪酬调整建议”",
+        "selection_reason": "`核心层(综合得分:92分)。依据: 报告中明确的数据分析导向的HR岗位(§4.2.3)，体现了数字化HR的核心要求，关联统计与数据分析、薪酬管理等多个核心知识点。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_006",
+      "name": "技术招聘专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 6,
+      "job_info": {
+        "responsibilities": [
+          "负责技术岗位的招聘需求分析和招聘计划制定",
+          "开发和维护招聘渠道，发布招聘信息",
+          "筛选技术简历，组织技术面试和评估",
+          "协调技术部门进行人才评估和决策",
+          "建立和维护人才库，储备技术人才"
+        ],
+        "requirements": {
+          "education": "本科及以上，计算机、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉IT技术岗位要求 2. 招聘渠道开发 3. 沟通与谈判能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "信息传输、软件和信息技术服务业",
+        "career_path": "技术招聘专员 → 高级招聘专员 → 招聘经理 → 招聘总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.2.2 - **原文引用:** “筛选技术简历，组织技术面试和评估”",
+        "selection_reason": "`核心层(综合得分:91分)。依据: 报告中针对高需求的信息技术行业的专门招聘岗位(§4.2.2)，专业性强，要求懂技术，是企业获取核心人才的关键角色。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_007",
+      "name": "培训专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 7,
+      "job_info": {
+        "responsibilities": [
+          "负责员工培训需求调研和分析",
+          "制定培训计划和课程方案",
+          "组织实施各类培训活动，评估培训效果",
+          "开发和更新培训教材和资源",
+          "协助制定员工职业发展规划"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、教育学等相关专业",
+          "experience": "1-3年及以上",
+          "skills": [
+            "1. 培训需求分析 2. 课程方案制定 3. 良好的授课能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "制造业",
+        "career_path": "培训专员 → 培训主管 → 培训经理 → 培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.1.3 - **原文引用:** “制定培训计划和课程方案”",
+        "selection_reason": "`核心层(综合得分:90分)。依据: HR核心职能岗位(§4.1.3)，在智能制造等行业转型背景下重要性凸显(§3.1)，关联培训与开发、职业规划等多个核心知识点。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_008",
+      "name": "生产主管",
+      "layer": 2,
+      "type": "job",
+      "sequence": 8,
+      "job_info": {
+        "responsibilities": [
+          "负责生产团队的人员管理和工作安排",
+          "制定生产计划，确保生产任务按时完成",
+          "组织员工技能培训，提升团队整体素质",
+          "负责团队绩效管理和激励机制实施",
+          "处理生产中的突发事件和员工问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，工业工程、机械制造等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 团队管理能力 2. 熟悉生产流程 3. 绩效管理与激励"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-18000 元",
+        "industry": "制造业",
+        "career_path": "生产主管 → 生产经理 → 生产总监 → 运营总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.1.2 - **原文引用:** “负责生产团队的人员管理和工作安排”",
+        "selection_reason": "`核心层(综合得分:88分)。依据: 报告中制造业的核心管理岗位(§4.1.2)，直接承担着人员管理、培训、绩效等HR职能，是HRM理论在业务一线的关键应用者。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_009",
+      "name": "销售经理",
+      "layer": 2,
+      "type": "job",
+      "sequence": 9,
+      "job_info": {
+        "responsibilities": [
+          "负责房地产销售团队的人员管理和工作安排",
+          "制定销售计划，确保销售目标达成",
+          "组织销售技能培训，提升团队销售能力",
+          "监控销售业绩，提供指导和反馈",
+          "激励销售团队，提高团队士气和凝聚力"
+        ],
+        "requirements": {
+          "education": "本科及以上，市场营销、房地产等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 销售与团队管理能力 2. 熟悉房地产销售流程 3. 激励与绩效管理"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-15000 元 5 年以上经验：月薪 15000-25000 元",
+        "industry": "房地产业",
+        "career_path": "销售经理 → 销售总监 → 营销总监 → 副总裁",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.7.2 - **原文引用:** “负责房地产销售团队的人员管理和工作安排”",
+        "selection_reason": "`核心层(综合得分:87分)。依据: 报告中核心业务管理岗位(§4.7.2)，直接管理人、财、物，全面应用人力资源规划、培训、绩效、薪酬激励等知识，发展路径清晰。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_010",
+      "name": "学校 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 10,
+      "job_info": {
+        "responsibilities": [
+          "负责学校的人力资源规划和人才发展",
+          "制定教师和教育管理人员的招聘计划",
+          "组织教师培训和专业发展活动",
+          "建立和完善教师绩效管理体系",
+          "设计适合教育行业的薪酬福利体系"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、教育学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉教育行业及政策 2. 教师绩效体系建立 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "教育行业",
+        "career_path": "学校 HR → 学校 HR 主管 → 学校 HR 经理 → 学校 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.4.1 - **原文引用:** “建立和完善教师绩效管理体系”",
+        "selection_reason": "`核心层(综合得分:86分)。依据: 报告中针对重点行业“教育”的通用HR岗位(§4.4.1)，具有鲜明的行业特性（如教师招聘、绩效管理），职责全面。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_011",
+      "name": "地产 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 11,
+      "job_info": {
+        "responsibilities": [
+          "负责房地产企业的人力资源规划和人才发展",
+          "制定房地产行业特色的招聘策略，招聘专业人才",
+          "设计和实施房地产行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理房地产行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、房地产等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉地产业务与人才需求 2. 了解地产政策法规 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "房地产业",
+        "career_path": "地产 HR → 地产 HR 主管 → 地产 HR 经理 → 地产 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.7.1 - **原文引用:** “制定房地产行业特色的招聘策略，招聘专业人才”",
+        "selection_reason": "`核心层(综合得分:85分)。依据: 报告中针对支柱产业“房地产业”的核心HR岗位(§4.7.1)，要求熟悉行业业务和政策，职责范围覆盖HR全模块。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_012",
+      "name": "医院 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 12,
+      "job_info": {
+        "responsibilities": [
+          "负责医院的人力资源规划和人才发展",
+          "制定医护人员和医疗管理人员的招聘计划",
+          "组织医疗行业特色的培训和发展项目",
+          "建立和完善医疗行业的绩效管理体系",
+          "处理医疗行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、医学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉医疗行业及政策 2. 医护人员绩效管理 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "医疗健康行业",
+        "career_path": "医院 HR → 医院 HR 主管 → 医院 HR 经理 → 医院 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.5.1 - **原文引用:** “建立和完善医疗行业的绩效管理体系”",
+        "selection_reason": "`核心层(综合得分:85分)。依据: 报告中针对核心民生行业“医疗健康”的通用HR岗位(§4.5.1)，行业壁垒高，专业性强，岗位职责全面。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_013",
+      "name": "建筑企业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 13,
+      "job_info": {
+        "responsibilities": [
+          "负责建筑企业的人力资源规划和人才发展",
+          "制定建筑企业特色的招聘策略，招聘建筑人才",
+          "设计和实施建筑企业的培训和发展项目",
+          "建立和完善建筑企业绩效管理体系，激励员工绩效",
+          "处理建筑企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、土木工程等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉建筑业务与人才需求 2. 了解建筑政策法规 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "建筑业",
+        "career_path": "建筑企业 HR → 建筑企业 HR 主管 → 建筑企业 HR 经理 → 建筑企业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.18.1 - **原文引用:** “处理建筑企业特殊的员工关系问题”",
+        "selection_reason": "`核心层(综合得分:84分)。依据: 报告中针对支柱产业“建筑业”的核心HR岗位(§4.18.1)，要求深入理解行业业务，岗位职责覆盖HR全模块。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_014",
+      "name": "物流 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 14,
+      "job_info": {
+        "responsibilities": [
+          "负责物流企业的人力资源规划和人才发展",
+          "制定物流行业特色的招聘策略，招聘专业人才",
+          "设计和实施物流行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理物流行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、物流管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉物流业务与人才需求 2. 了解物流政策法规 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "交通运输、仓储和邮政业",
+        "career_path": "物流 HR → 物流 HR 主管 → 物流 HR 经理 → 物流 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.8.1 - **原文引用:** “设计和实施物流行业的培训和发展项目”",
+        "selection_reason": "`核心层(综合得分:84分)。依据: 报告中针对基础性产业“物流业”的核心HR岗位(§4.8.1)，与北京物资学院的物流特色紧密相关，职责全面。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_015",
+      "name": "供应链 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 15,
+      "job_info": {
+        "responsibilities": [
+          "负责供应链企业的人力资源规划和人才发展",
+          "制定供应链行业特色的招聘策略，招聘专业人才",
+          "设计和实施供应链行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理供应链行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、供应链管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉供应链业务 2. 沟通与团队协作 3. 了解相关政策法规"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "交通运输、仓储和邮政业",
+        "career_path": "供应链 HR → 供应链 HR 主管 → 供应链 HR 经理 → 供应链 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.8.2 - **原文引用:** “负责供应链企业的人力资源规划和人才发展”",
+        "selection_reason": "`核心层(综合得分:84分)。依据: 报告中描述为比物流HR更综合的岗位(§4.8.2)，与学校特色专业关联度高，体现了产业发展趋势。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_016",
+      "name": "项目经理",
+      "layer": 2,
+      "type": "job",
+      "sequence": 16,
+      "job_info": {
+        "responsibilities": [
+          "负责建筑项目的人力资源规划和人员配置",
+          "制定项目团队招聘计划和策略",
+          "组织项目团队培训和发展活动",
+          "建立和完善项目团队绩效管理体系",
+          "处理项目团队特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，项目管理、土木工程等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 项目管理能力 2. 团队管理与沟通 3. 熟悉建筑流程"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-13000 元 5 年以上经验：月薪 13000-25000 元",
+        "industry": "建筑业",
+        "career_path": "项目经理 → 项目总监 → 工程总监 → 副总裁",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.18.2 - **原文引用:** “建立和完善项目团队绩效管理体系”",
+        "selection_reason": "`核心层(综合得分:83分)。依据: 报告中建筑业的核心管理岗位(§4.18.2)，全面负责项目团队的人员管理，是HRM理论在项目制场景下的综合应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_017",
+      "name": "研发团队 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 17,
+      "job_info": {
+        "responsibilities": [
+          "负责研发团队的人力资源规划和人员配置",
+          "制定研发团队招聘计划和策略，招聘研发人才",
+          "组织研发团队培训和发展活动，提升技术能力",
+          "建立和完善研发团队绩效管理体系，激励创新成果",
+          "设计适合研发团队的薪酬福利体系，包括股权激励"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、技术管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉研发流程与人才需求 2. 创新成果的绩效激励 3. 沟通与团队协作"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-15000 元 5 年以上经验：月薪 15000-25000 元",
+        "industry": "科学研究和技术服务业",
+        "career_path": "研发团队 HR → 研发团队 HR 主管 → 研发团队 HR 经理 → 研发团队 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.12.2 - **原文引用:** “设计适合研发团队的薪酬福利体系，包括股权激励”",
+        "selection_reason": "`核心层(综合得分:82分)。依据: 报告中针对知识密集型行业的HR岗位(§4.12.2)，对HR的专业性要求高（如激励创新、股权激励），是HRBP在研发领域的具体体现。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_018",
+      "name": "培训师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 18,
+      "job_info": {
+        "responsibilities": [
+          "负责培训课程的设计和开发",
+          "实施培训课程，评估培训效果",
+          "制定培训计划和预算",
+          "跟踪和评估培训效果，提供改进建议",
+          "指导和辅导学员，促进学习成果转化"
+        ],
+        "requirements": {
+          "education": "本科及以上，教育学、心理学等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 授课与沟通能力 2. 教学设计与创新能力 3. 熟练使用培训工具"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "教育行业",
+        "career_path": "培训师 → 高级培训师 → 培训经理 → 培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.4.2 - **原文引用:** “负责培训课程的设计和开发”",
+        "selection_reason": "`扩展层(综合得分:82分)。依据: 报告中教育行业的核心专业岗位(§4.4.2)，是培训与开发知识模块最直接的实践者，对授课、课程设计等技能要求高。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_019",
+      "name": "合规专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 19,
+      "job_info": {
+        "responsibilities": [
+          "负责金融机构的合规政策和流程制定",
+          "监控和评估业务活动的合规性",
+          "组织合规培训和教育活动",
+          "处理合规风险和违规事件",
+          "跟踪和分析合规政策和法规的变化"
+        ],
+        "requirements": {
+          "education": "本科及以上，法律、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉金融法规 2. 风险识别与分析 3. 沟通与书面表达"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "金融业",
+        "career_path": "合规专员 → 合规主管 → 合规经理 → 合规总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.3.2 - **原文引用:** “监控和评估业务活动的合规性”",
+        "selection_reason": "`扩展层(综合得分:81分)。依据: 报告中金融业高度强调的岗位(§4.3.2)，关联劳动法、员工关系、风险管理等核心知识点，体现了HR在特定行业的专业深化。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_020",
+      "name": "科研机构 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 20,
+      "job_info": {
+        "responsibilities": [
+          "负责科研机构的人力资源规划和人才发展",
+          "制定科研机构特色的招聘策略，招聘科研人才",
+          "设计和实施科研机构的培训和发展项目",
+          "建立和完善科研机构绩效管理体系，激励科研创新",
+          "处理科研机构特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、科学管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉科研业务与人才需求 2. 激励科研创新 3. 了解相关政策法规"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "科学研究和技术服务业",
+        "career_path": "科研机构 HR → 科研机构 HR 主管 → 科研机构 HR 经理 → 科研机构 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.12.1 - **原文引用:** “建立和完善科研机构绩效管理体系，激励科研创新”",
+        "selection_reason": "`扩展层(综合得分:80分)。依据: 报告中针对特定行业的HR岗位(§4.12.1)，要求对知识型员工的管理有深刻理解，尤其在激励创新方面有特殊要求。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_021",
+      "name": "教师招聘专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 21,
+      "job_info": {
+        "responsibilities": [
+          "负责学校和教育机构的教师招聘需求分析",
+          "制定教师招聘计划和策略",
+          "开发和维护教师招聘渠道",
+          "筛选教师简历，组织面试和试讲",
+          "跟踪教师入职后的表现和适应情况"
+        ],
+        "requirements": {
+          "education": "本科及以上，教育学、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉教师招聘标准流程 2. 沟通与判断力 3. 了解教育政策"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "教育行业",
+        "career_path": "教师招聘专员 → 教师招聘主管 → 教师招聘经理 → 招聘总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.4.3 - **原文引用:** “筛选教师简历，组织面试和试讲”",
+        "selection_reason": "`扩展层(综合得分:80分)。依据: 报告中教育行业的核心职能岗位(§4.4.3)，专业性强（如组织试讲），是保障教学质量的人才入口。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_022",
+      "name": "医护人员招聘专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 22,
+      "job_info": {
+        "responsibilities": [
+          "负责医院和医疗机构的医护人员招聘需求分析",
+          "制定医护人员招聘计划和策略",
+          "开发和维护医护人员招聘渠道",
+          "筛选医护人员简历，组织专业面试和评估",
+          "协调医院和医疗机构进行人才评估和决策"
+        ],
+        "requirements": {
+          "education": "本科及以上，医学、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉医护招聘标准流程 2. 沟通与判断力 3. 了解医疗政策"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "医疗健康行业",
+        "career_path": "医护人员招聘专员 → 医护人员招聘主管 → 医护人员招聘经理 → 招聘总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.5.2 - **原文引用:** “筛选医护人员简历，组织专业面试和评估”",
+        "selection_reason": "`扩展层(综合得分:79分)。依据: 报告中医疗健康行业的核心职能岗位(§4.5.2)，专业壁垒高，是保障医疗服务质量的人才入口。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_023",
+      "name": "销售团队主管",
+      "layer": 2,
+      "type": "job",
+      "sequence": 23,
+      "job_info": {
+        "responsibilities": [
+          "负责销售团队的人员管理和工作安排",
+          "制定销售计划，确保销售目标达成",
+          "组织销售技能培训，提升团队销售能力",
+          "监控销售业绩，提供指导和反馈",
+          "激励销售团队，提高团队士气和凝聚力"
+        ],
+        "requirements": {
+          "education": "本科及以上，市场营销、工商管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 销售与团队管理能力 2. 熟悉零售销售流程 3. 激励与绩效指导"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "批发和零售业",
+        "career_path": "销售团队主管 → 销售经理 → 销售总监 → 营销总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.6.2 - **原文引用:** “组织销售技能培训，提升团队销售能力”",
+        "selection_reason": "`扩展层(综合得分:79分)。依据: 报告中零售业的核心业务管理岗位(§4.6.2)，承担了团队内HRM的大部分职能（招聘、培训、绩效、激励），是业务与人事的结合点。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_024",
+      "name": "政府部门 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 24,
+      "job_info": {
+        "responsibilities": [
+          "负责政府部门的人力资源规划和人员配置",
+          "制定公务员和事业单位招聘计划和策略",
+          "组织政府部门员工培训和发展活动",
+          "建立和完善政府部门绩效管理体系",
+          "设计适合政府部门的薪酬福利体系"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、公共管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉政府工作流程 2. 了解公共部门政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-9000 元 5 年以上经验：月薪 9000-12000 元",
+        "industry": "公共管理、社会保障和社会组织",
+        "career_path": "政府部门 HR → 政府部门 HR 主管 → 政府部门 HR 经理 → 政府部门 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.11.1 - **原文引用:** “制定公务员和事业单位招聘计划和策略”",
+        "selection_reason": "`扩展层(综合得分:78分)。依据: 报告中分析了公共管理领域的HR应用(§4.11.1)，这类岗位是HRM理论在非企业组织中的重要实践，具有特殊性和稳定性。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_025",
+      "name": "事业单位 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 25,
+      "job_info": {
+        "responsibilities": [
+          "负责事业单位的人力资源规划和人员配置",
+          "制定事业单位招聘计划和策略",
+          "组织事业单位员工培训和发展活动",
+          "建立和完善事业单位绩效管理体系",
+          "设计适合事业单位的薪酬福利体系"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、公共管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉事业单位流程 2. 了解相关政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-9000 元 5 年以上经验：月薪 9000-12000 元",
+        "industry": "公共管理、社会保障和社会组织",
+        "career_path": "事业单位 HR → 事业单位 HR 主管 → 事业单位 HR 经理 → 事业单位 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.11.2 - **原文引用:** “处理事业单位特殊的员工关系问题”",
+        "selection_reason": "`扩展层(综合得分:78分)。依据: 报告中分析了公共管理领域的HR应用(§4.11.2)，与政府HR类似，是HRM理论在特定公共部门的实践，就业市场稳定。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_026",
+      "name": "文化娱乐行业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 26,
+      "job_info": {
+        "responsibilities": [
+          "负责文化娱乐企业的人力资源规划和人才发展",
+          "制定文化娱乐行业特色的招聘策略，招聘专业人才",
+          "设计和实施文化娱乐行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理文化娱乐行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、文化产业等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉文娱行业业务 2. 了解相关政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "文化、体育和娱乐业",
+        "career_path": "文化娱乐行业 HR → 文化娱乐行业 HR 主管 → 文化娱乐行业 HR 经理 → 文化娱乐行业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.10.1 - **原文引用:** “制定文化娱乐行业特色的招聘策略，招聘专业人才”",
+        "selection_reason": "`扩展层(综合得分:77分)。依据: 报告中针对特定行业的HR岗位(§4.10.1)，要求熟悉行业特点（如创意人才管理），是HRM在文创领域的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_027",
+      "name": "能源行业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 27,
+      "job_info": {
+        "responsibilities": [
+          "负责能源企业的人力资源规划和人才发展",
+          "制定能源行业特色的招聘策略，招聘专业人才",
+          "设计和实施能源行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理能源行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、能源管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉能源行业业务 2. 了解相关政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "电力、热力、燃气及水生产和供应业",
+        "career_path": "能源行业 HR → 能源行业 HR 主管 → 能源行业 HR 经理 → 能源行业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.17.1 - **原文引用:** “负责能源企业的人力资源规划和人才发展”",
+        "selection_reason": "`扩展层(综合得分:76分)。依据: 报告中针对基础性产业“能源业”的HR岗位(§4.17.1)，行业属性强，对安全、合规有较高要求，岗位稳定。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_028",
+      "name": "地产项目 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 28,
+      "job_info": {
+        "responsibilities": [
+          "负责房地产项目的人力资源规划和人员配置",
+          "制定项目团队招聘计划和策略",
+          "组织项目团队培训和发展活动",
+          "建立和完善项目团队绩效管理体系",
+          "处理项目团队特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、项目管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉地产项目管理流程 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "房地产业",
+        "career_path": "地产项目 HR → 地产项目 HR 主管 → 地产项目 HR 经理 → 地产项目 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.7.3 - **原文引用:** “负责房地产项目的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:76分)。依据: 报告中地产HR的细分岗位(§4.7.3)，更贴近一线项目，对HR的实操和现场应变能力要求高。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_029",
+      "name": "矿山 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 29,
+      "job_info": {
+        "responsibilities": [
+          "负责矿山企业的人力资源规划和人才发展",
+          "制定矿山企业特色的招聘策略，招聘专业人才",
+          "设计和实施矿山企业的培训和发展项目",
+          "建立和完善矿山企业绩效管理体系，激励员工绩效",
+          "处理矿山企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、采矿工程等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉矿山业务 2. 了解安全法规政策 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "采矿业",
+        "career_path": "矿山 HR → 矿山 HR 主管 → 矿山 HR 经理 → 矿山 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.16.1 - **原文引用:** “了解矿山安全法规和政策”",
+        "selection_reason": "`扩展层(综合得分:75分)。依据: 报告中针对传统基础产业“采矿业”的HR岗位(§4.16.1)，行业特殊性极强，尤其强调安全法规，是HRM在特定艰苦环境下的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_030",
+      "name": "零售门店 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 30,
+      "job_info": {
+        "responsibilities": [
+          "负责零售门店的人力资源规划和人员配置",
+          "制定门店员工招聘计划和策略",
+          "组织门店员工培训和发展活动",
+          "建立和完善门店绩效管理体系，激励员工绩效",
+          "处理零售门店特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、市场营销等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉零售行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "批发和零售业",
+        "career_path": "零售门店 HR → 零售区域 HR → 零售 HR 经理 → 零售 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.6.1 - **原文引用:** “负责零售门店的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:75分)。依据: 报告中针对零售业一线的HR岗位(§4.6.1)，工作节奏快，直面大量基层员工，对HR的实操和应变能力是很好的锻炼。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_031",
+      "name": "职业培训师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 31,
+      "job_info": {
+        "responsibilities": [
+          "负责职业培训机构的人力资源规划和人才发展",
+          "制定职业培训课程和培训计划",
+          "组织实施职业技能培训活动，评估培训效果",
+          "开发和更新职业培训教材和资源",
+          "协助制定学员职业发展规划"
+        ],
+        "requirements": {
+          "education": "本科及以上，教育学、心理学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 授课能力 2. 教学设计与创新 3. 熟悉职业培训需求"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "教育行业",
+        "career_path": "职业培训师 → 高级职业培训师 → 职业培训经理 → 职业培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.20.1 - **原文引用:** “组织实施职业技能培训活动，评估培训效果”",
+        "selection_reason": "`扩展层(综合得分:75分)。依据: 报告中教育行业的专业岗位(§4.20.1)，是企业培训师的延伸，更侧重于面向社会的职业技能提升，市场需求广泛。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_032",
+      "name": "环保行业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 32,
+      "job_info": {
+        "responsibilities": [
+          "负责环保企业的人力资源规划和人才发展",
+          "制定环保行业特色的招聘策略，招聘专业人才",
+          "设计和实施环保行业的培训和发展项目",
+          "建立和完善绩效管理体系，激励员工绩效",
+          "处理环保行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、环境科学等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉环保行业业务 2. 了解相关政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "水利、环境和公共设施管理业",
+        "career_path": "环保行业 HR → 环保行业 HR 主管 → 环保行业 HR 经理 → 环保行业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.13.1 - **原文引用:** “制定环保行业特色的招聘策略，招聘专业人才”",
+        "selection_reason": "`扩展层(综合得分:74分)。依据: 报告中针对新兴的、政策驱动的环保行业的HR岗位(§4.13.1)，要求熟悉行业政策，是HRM在绿色经济领域的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_033",
+      "name": "艺人经纪",
+      "layer": 2,
+      "type": "job",
+      "sequence": 33,
+      "job_info": {
+        "responsibilities": [
+          "负责艺人的经纪管理和职业发展规划",
+          "制定艺人招聘计划和策略，挖掘和培养新人",
+          "组织艺人培训和发展活动，提升艺人专业能力",
+          "建立和完善艺人绩效管理体系，激励艺人发展",
+          "处理艺人特殊的工作关系和需求"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、艺术管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 沟通能力与人脉资源 2. 熟悉文娱行业与艺人市场 3. 职业发展规划能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-25000 元",
+        "industry": "文化、体育和娱乐业",
+        "career_path": "艺人经纪 → 高级艺人经纪 → 艺人经纪总监 → 艺人经纪公司总经理",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.10.2 - **原文引用:** “负责艺人的经纪管理和职业发展规划”",
+        "selection_reason": "`扩展层(综合得分:74分)。依据: 报告中文化娱乐行业高度专业化的岗位(§4.10.2)，是HRM中个人发展规划、培训、薪酬激励等模块在特殊“一对一”场景下的极致应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_034",
+      "name": "教育咨询师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 34,
+      "job_info": {
+        "responsibilities": [
+          "负责教育咨询机构的人力资源规划和人才发展",
+          "制定教育咨询服务计划和策略",
+          "组织教育咨询服务培训和发展活动",
+          "建立和完善教育咨询机构绩效管理体系",
+          "处理教育咨询行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "",
+          "experience": "",
+          "skills": []
+        },
+        "salary_range": "",
+        "industry": "教育行业",
+        "career_path": "",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.20.2 - **原文引用:** “制定教育咨询服务计划和策略”",
+        "selection_reason": "`扩展层(综合得分:74分)。依据: 报告中教育服务链条上的专业岗位(§4.20.2)，虽然报告对其HR维度的描述不完整，但该岗位是连接教育资源和学生需求的关键，涉及职业规划等HR相关知识。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_035",
+      "name": "酒店 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 35,
+      "job_info": {
+        "responsibilities": [
+          "负责酒店的人力资源规划和人员配置",
+          "制定酒店员工招聘计划和策略",
+          "组织酒店员工培训和发展活动",
+          "建立和完善酒店绩效管理体系，激励员工绩效",
+          "处理酒店行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、酒店管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉酒店行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "住宿和餐饮业",
+        "career_path": "酒店 HR → 酒店 HR 主管 → 酒店 HR 经理 → 酒店 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.9.1 - **原文引用:** “建立和完善酒店绩效管理体系，激励员工绩效”",
+        "selection_reason": "`扩展层(综合得分:73分)。依据: 报告中服务业的典型HR岗位(§4.9.1)，劳动密集型，对员工关系、一线员工培训和激励有较高要求，实践性强。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_036",
+      "name": "施工管理专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 36,
+      "job_info": {
+        "responsibilities": [
+          "负责建筑施工现场的人力资源规划和人员配置",
+          "制定施工现场员工招聘计划和策略",
+          "组织施工技术培训和发展活动",
+          "建立和完善施工现场绩效管理体系",
+          "处理施工现场特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，土木工程、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉施工技术与人才需求 2. 沟通与协作能力 3. 适应现场工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "建筑业",
+        "career_path": "施工管理专员 → 施工管理主管 → 施工管理经理 → 施工管理总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.18.3 - **原文引用:** “负责建筑施工现场的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:73分)。依据: 报告中建筑业的一线管理岗位(§4.18.3)，直接面对和管理大量建筑工人，是员工关系、安全培训等HR知识在艰苦场景下的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_037",
+      "name": "农业企业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 37,
+      "job_info": {
+        "responsibilities": [
+          "负责农业企业的人力资源规划和人才发展",
+          "制定农业企业特色的招聘策略，招聘农业人才",
+          "设计和实施农业企业的培训和发展项目",
+          "建立和完善农业企业绩效管理体系，激励农业生产",
+          "处理农业企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、农业管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉农业业务与政策 2. 沟通与协作能力 3. 激励农业生产的绩效管理"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "农林牧渔业",
+        "career_path": "农业企业 HR → 农业企业 HR 主管 → 农业企业 HR 经理 → 农业企业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.15.1 - **原文引用:** “激励农业生产”",
+        "selection_reason": "`扩展层(综合得分:72分)。依据: 报告中针对第一产业的HR岗位(§4.15.1)，具有鲜明的行业特点（如受季节、政策影响大），是HRM在现代农业企业的应用探索。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_038",
+      "name": "餐饮门店 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 38,
+      "job_info": {
+        "responsibilities": [
+          "负责餐饮门店的人力资源规划和人员配置",
+          "制定餐饮门店员工招聘计划和策略",
+          "组织餐饮门店员工培训和发展活动",
+          "建立和完善餐饮门店绩效管理体系",
+          "处理餐饮门店特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、餐饮管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉餐饮行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "住宿和餐饮业",
+        "career_path": "餐饮门店 HR → 餐饮区域 HR → 餐饮 HR 经理 → 餐饮 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.9.2 - **原文引用:** “负责餐饮门店的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:72分)。依据: 报告中服务业的一线HR岗位(§4.9.2)，与零售门店HR类似，劳动密集，人员流动性大，对招聘效率、员工关系管理是巨大考验。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_039",
+      "name": "社会组织 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 39,
+      "job_info": {
+        "responsibilities": [
+          "负责社会组织的人力资源规划和人员配置",
+          "制定社会组织招聘计划和策略",
+          "组织社会组织员工培训和发展活动",
+          "建立和完善社会组织绩效管理体系",
+          "处理社会组织特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、社会工作等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉社会组织流程 2. 了解相关政策法规 3. 沟通与协作能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-8000 元 5 年以上经验：月薪 8000-12000 元",
+        "industry": "公共管理、社会保障和社会组织",
+        "career_path": "社会组织 HR → 社会组织 HR 主管 → 社会组织 HR 经理 → 社会组织 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.11.3 - **原文引用:** “设计适合社会组织的薪酬福利体系”",
+        "selection_reason": "`扩展层(综合得分:71分)。依据: 报告中非营利组织的HR岗位(§4.11.3)，在激励（非物质激励）、薪酬（水平有限）等方面有别于企业，是对HRM理论的特殊应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_040",
+      "name": "仓储管理专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 40,
+      "job_info": {
+        "responsibilities": [
+          "负责仓储部门的人力资源规划和人员配置",
+          "制定仓储员工招聘计划和策略",
+          "组织仓储员工培训和发展活动",
+          "建立和完善仓储部门绩效管理体系",
+          "处理仓储部门特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，物流管理、仓储管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉仓储管理流程 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "交通运输、仓储和邮政业",
+        "career_path": "仓储管理专员 → 仓储管理主管 → 仓储管理经理 → 仓储管理总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.8.3 - **原文引用:** “建立和完善仓储部门绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:71分)。依据: 报告中物流业的一线管理岗位(§4.8.3)，是业务与人事管理的结合点，对员工培训（安全、技能）、绩效管理有具体要求。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_041",
+      "name": "医院培训专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 41,
+      "job_info": {
+        "responsibilities": [
+          "负责医院和医疗机构的培训需求调研和分析",
+          "制定医护人员培训计划和课程方案",
+          "组织实施医疗专业培训活动，评估培训效果",
+          "开发和更新医疗培训教材和资源",
+          "协助制定医护人员职业发展规划"
+        ],
+        "requirements": {
+          "education": "本科及以上，医学、教育学等相关专业",
+          "experience": "1-3年及以上",
+          "skills": [
+            "1. 熟悉医疗培训需求 2. 授课与沟通能力 3. 了解医疗政策"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "医疗健康行业",
+        "career_path": "医院培训专员 → 医院培训主管 → 医院培训经理 → 医院培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.5.3 - **原文引用:** “组织实施医疗专业培训活动，评估培训效果”",
+        "selection_reason": "`扩展层(综合得分:70分)。依据: 报告中医疗行业的专业职能岗位(§4.5.3)，专业性强，对培训内容（医疗专业知识）和效果要求高，是人才发展的关键环节。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_042",
+      "name": "电力工程师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 42,
+      "job_info": {
+        "responsibilities": [
+          "负责电力企业的人力资源规划和人员配置",
+          "制定电力企业员工招聘计划和策略",
+          "组织电力技术培训和发展活动",
+          "建立和完善电力企业绩效管理体系",
+          "处理电力企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，电气工程、人力资源管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉电力技术 2. 沟通与协作能力 3. 适应企业工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-13000 元 5 年以上经验：月薪 13000-20000 元",
+        "industry": "电力、热力、燃气及水生产和供应业",
+        "career_path": "电力工程师 → 电力主管 → 电力经理 → 电力总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.17.2 - **原文引用:** “组织电力技术培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:70分)。依据: 报告将此技术岗位赋予了HR管理职能(§4.17.2)，反映了技术专家走向管理的路径中，对HRM知识的应用需求。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_043",
+      "name": "采矿工程师",
+      "layer": 2,
+      "type": "job",
+      "sequence": 43,
+      "job_info": {
+        "responsibilities": [
+          "负责采矿企业的人力资源规划和人员配置",
+          "制定采矿企业员工招聘计划和策略",
+          "组织采矿技术培训和发展活动",
+          "建立和完善采矿企业绩效管理体系",
+          "处理采矿企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，采矿工程、人力资源管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉采矿技术 2. 沟通与协作能力 3. 适应采矿工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 7000-9000 元 1-3 年经验：月薪 9000-13000 元 5 年以上经验：月薪 13000-20000 元",
+        "industry": "采矿业",
+        "career_path": "采矿工程师 → 采矿主管 → 采矿经理 → 采矿总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.16.3 - **原文引用:** “建立和完善采矿企业绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:69分)。依据: 与电力工程师类似，报告将技术岗位赋予了HR管理职能(§4.16.3)，展示了HRM知识在工程技术人员职业发展中的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_044",
+      "name": "项目管理专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 44,
+      "job_info": {
+        "responsibilities": [
+          "负责科研项目的人力资源规划和人员配置",
+          "制定项目团队招聘计划和策略",
+          "组织项目团队培训和发展活动",
+          "建立和完善项目团队绩效管理体系",
+          "处理项目团队特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，项目管理、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉项目管理流程 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "科学研究和技术服务业",
+        "career_path": "项目管理专员 → 项目管理主管 → 项目管理经理 → 项目管理总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.12.3 - **原文引用:** “负责科研项目的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:68分)。依据: 报告中将项目管理岗位的HR职责明确化(§4.12.3)，体现了在项目制工作模式下，项目经理需要具备的HR管理技能。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_045",
+      "name": "零售培训专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 45,
+      "job_info": {
+        "responsibilities": [
+          "负责零售门店员工的培训需求调研和分析",
+          "制定零售门店员工培训计划和课程方案",
+          "组织实施零售技能培训活动，评估培训效果",
+          "开发和更新零售培训教材和资源",
+          "协助制定员工职业发展规划"
+        ],
+        "requirements": {
+          "education": "本科及以上，教育学、人力资源管理等相关专业",
+          "experience": "1-3年及以上",
+          "skills": [
+            "1. 熟悉零售培训需求 2. 授课与沟通能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "批发和零售业",
+        "career_path": "零售培训专员 → 零售培训主管 → 零售培训经理 → 零售培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.6.3 - **原文引用:** “组织实施零售技能培训活动，评估培训效果”",
+        "selection_reason": "`扩展层(综合得分:68分)。依据: 报告中零售业的专门职能岗位(§4.6.3)，针对性强（零售技能），对提升一线员工服务能力和销售业绩至关重要。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_046",
+      "name": "活动策划专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 46,
+      "job_info": {
+        "responsibilities": [
+          "负责文化活动的人力资源规划和人员配置",
+          "制定活动策划团队招聘计划和策略",
+          "组织活动策划团队培训和发展活动",
+          "建立和完善活动策划团队绩效管理体系",
+          "处理活动策划团队特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、活动策划等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉活动策划行业 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "文化、体育和娱乐业",
+        "career_path": "活动策划专员 → 活动策划主管 → 活动策划经理 → 活动策划总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.10.3 - **原文引用:** “负责文化活动的人力资源规划和人员配置”",
+        "selection_reason": "`扩展层(综合得分:67分)。依据: 报告中将项目导向的活动策划岗赋予了团队HR管理职能(§4.10.3)，是HRM知识在文娱项目管理中的应用体现。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_047",
+      "name": "快递企业 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 47,
+      "job_info": {
+        "responsibilities": [
+          "负责快递企业的人力资源规划和人才发展",
+          "制定快递企业特色的招聘策略，招聘快递人才",
+          "设计和实施快递企业的培训和发展项目",
+          "建立和完善快递企业绩效管理体系，激励员工绩效",
+          "处理快递企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、物流管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉快递业务与政策 2. 沟通与协作能力 3. 大规模人员管理能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "交通运输、仓储和邮政业",
+        "career_path": "快递企业 HR → 快递企业 HR 主管 → 快递企业 HR 经理 → 快递企业 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.19.2 - **原文引用:** “处理快递企业特殊的员工关系问题”",
+        "selection_reason": "`扩展层(综合得分:67分)。依据: 报告中物流HR的细分岗位(§4.19.2)，劳动密集型、人员流动快，对招聘效率、员工关系、计件薪酬等模块的实践要求极高。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_048",
+      "name": "养殖专家",
+      "layer": 2,
+      "type": "job",
+      "sequence": 48,
+      "job_info": {
+        "responsibilities": [
+          "负责养殖企业的人力资源规划和人员配置",
+          "制定养殖企业员工招聘计划和策略",
+          "组织养殖技术培训和发展活动",
+          "建立和完善养殖企业绩效管理体系",
+          "处理养殖企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，动物科学、人力资源管理等相关专业",
+          "experience": "3-5年及以上",
+          "skills": [
+            "1. 熟悉养殖技术 2. 沟通与协作能力 3. 适应企业工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "农林牧渔业",
+        "career_path": "养殖专家 → 养殖技术总监 → 养殖企业总经理 → 农业产业化专家",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.15.2 - **原文引用:** “组织养殖技术培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:66分)。依据: 报告中农业领域的技术管理岗位(§4.15.2)，展示了HRM知识向一线技术专家赋能，帮助其承担管理职责的应用路径。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_049",
+      "name": "燃气技术专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 49,
+      "job_info": {
+        "responsibilities": [
+          "负责燃气企业的人力资源规划和人员配置",
+          "制定燃气企业员工招聘计划和策略",
+          "组织燃气技术培训和发展活动",
+          "建立和完善燃气企业绩效管理体系",
+          "处理燃气企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，燃气工程、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉燃气技术 2. 沟通与协作能力 3. 适应企业工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "电力、热力、燃气及水生产和供应业",
+        "career_path": "燃气技术专员 → 燃气技术主管 → 燃气技术经理 → 燃气技术总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.17.3 - **原文引用:** “组织燃气技术培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:66分)。依据: 报告中能源行业的技术管理岗(§4.17.3)，与电力工程师类似，说明了HRM知识对于技术人才向管理转型的重要性。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_050",
+      "name": "餐饮培训专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 50,
+      "job_info": {
+        "responsibilities": [
+          "负责餐饮门店员工的培训需求调研和分析",
+          "制定餐饮门店员工培训计划和课程方案",
+          "组织实施餐饮服务技能培训活动，评估培训效果",
+          "开发和更新餐饮培训教材和资源",
+          "协助制定员工职业发展规划"
+        ],
+        "requirements": {
+          "education": "本科及以上，教育学、人力资源管理等相关专业",
+          "experience": "1-3年及以上",
+          "skills": [
+            "1. 熟悉餐饮培训需求 2. 授课与沟通能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "住宿和餐饮业",
+        "career_path": "餐饮培训专员 → 餐饮培训主管 → 餐饮培训经理 → 餐饮培训总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.9.3 - **原文引用:** “开发和更新餐饮培训教材和资源”",
+        "selection_reason": "`扩展层(综合得分:65分)。依据: 报告中餐饮业的专门职能岗位(§4.9.3)，对标准化服务流程的培训和落地至关重要，是提升服务质量的关键。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_051",
+      "name": "地质勘探专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 51,
+      "job_info": {
+        "responsibilities": [
+          "负责地质勘探企业的人力资源规划和人员配置",
+          "制定地质勘探员工招聘计划和策略",
+          "组织地质勘探技术培训和发展活动",
+          "建立和完善地质勘探企业绩效管理体系",
+          "处理地质勘探企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，地质勘探、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉地质勘探技术 2. 沟通与协作能力 3. 适应野外工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 6000-8000 元 1-3 年经验：月薪 8000-12000 元 5 年以上经验：月薪 12000-20000 元",
+        "industry": "采矿业",
+        "career_path": "地质勘探专员 → 地质勘探主管 → 地质勘探经理 → 地质勘探总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.16.2 - **原文引用:** “组织地质勘探技术培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:65分)。依据: 报告中采矿业的技术管理岗位(§4.16.2)，工作环境特殊，展示了HRM知识在野外项目团队管理中的应用。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_052",
+      "name": "运输调度专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 52,
+      "job_info": {
+        "responsibilities": [
+          "负责运输企业的人力资源规划和人员配置",
+          "制定运输员工招聘计划和策略",
+          "组织运输技术培训和发展活动",
+          "建立和完善运输企业绩效管理体系",
+          "处理运输企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，交通运输、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉运输技术 2. 沟通与协作能力 3. 适应企业工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "交通运输、仓储和邮政业",
+        "career_path": "运输调度专员 → 运输调度主管 → 运输调度经理 → 运输调度总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.19.3 - **原文引用:** “建立和完善运输企业绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:64分)。依据: 报告中运输业的一线管理岗位(§4.19.3)，是业务操作与人员管理的结合点，对安全管理、绩效管理有特殊要求。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_053",
+      "name": "家政服务 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 53,
+      "job_info": {
+        "responsibilities": [
+          "负责家政服务企业的人力资源规划和人员配置",
+          "制定家政服务员工招聘计划和策略",
+          "组织家政服务员工培训和发展活动",
+          "建立和完善家政服务企业绩效管理体系",
+          "处理家政服务行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、家政管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉家政行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "居民服务、修理和其他服务业",
+        "career_path": "家政服务 HR → 家政服务 HR 主管 → 家政服务 HR 经理 → 家政服务 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.14.1 - **原文引用:** “组织家政服务员工培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:63分)。依据: 报告中居民服务业的HR岗位(§4.14.1)，虽然薪资水平不高，但市场需求巨大，对非标准化服务的培训和管理是其工作难点。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_054",
+      "name": "环境监测专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 54,
+      "job_info": {
+        "responsibilities": [
+          "负责环境监测部门的人力资源规划和人员配置",
+          "制定环境监测员工招聘计划和策略",
+          "组织环境监测员工培训和发展活动",
+          "建立和完善环境监测部门绩效管理体系",
+          "处理环境监测部门特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，环境科学、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉环境监测流程 2. 沟通与协作能力 3. 适应工作环境压力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "水利、环境和公共设施管理业",
+        "career_path": "环境监测专员 → 环境监测主管 → 环境监测经理 → 环境监测总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.13.2 - **原文引用:** “组织环境监测员工培训和发展活动”",
+        "selection_reason": "`扩展层(综合得分:62分)。依据: 报告中环保行业的技术管理岗位(§4.13.2)，说明了HRM知识在专业技术团队管理中的普遍适用性。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_055",
+      "name": "农产品加工专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 55,
+      "job_info": {
+        "responsibilities": [
+          "负责农产品加工企业的人力资源规划和人员配置",
+          "制定农产品加工员工招聘计划和策略",
+          "组织农产品加工技术培训和发展活动",
+          "建立和完善农产品加工企业绩效管理体系",
+          "处理农产品加工企业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，食品科学、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉农产品加工技术 2. 沟通与协作能力 3. 适应企业工作环境"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "农林牧渔业",
+        "career_path": "农产品加工专员 → 农产品加工主管 → 农产品加工经理 → 农产品加工总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.15.3 - **原文引用:** “建立和完善农产品加工企业绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:61分)。依据: 报告中农业产业链的延伸岗位(§4.15.3)，其管理模式介于农业和制造业之间，是HRM知识应用的具体场景。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_056",
+      "name": "维修服务 HR",
+      "layer": 2,
+      "type": "job",
+      "sequence": 56,
+      "job_info": {
+        "responsibilities": [
+          "负责维修服务企业的人力资源规划和人员配置",
+          "制定维修服务员工招聘计划和策略",
+          "组织维修服务员工培训和发展活动",
+          "建立和完善维修服务企业绩效管理体系",
+          "处理维修服务行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、维修管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉维修服务行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "居民服务、修理和其他服务业",
+        "career_path": "维修服务 HR → 维修服务 HR 主管 → 维修服务 HR 经理 → 维修服务 HR 总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.14.2 - **原文引用:** “建立和完善维修服务企业绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:60分)。依据: 报告中居民服务业的HR岗位(§4.14.2)，管理对象为蓝领技术工人，对技能培训、计件式绩效薪酬有较高要求。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_057",
+      "name": "公共设施管理专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 57,
+      "job_info": {
+        "responsibilities": [
+          "负责公共设施管理部门的人力资源规划和人员配置",
+          "制定公共设施管理员工招聘计划和策略",
+          "组织公共设施管理员工培训和发展活动",
+          "建立和完善公共设施管理部门绩效管理体系",
+          "处理公共设施管理部门特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，公共事业管理、人力资源管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉公共设施管理流程 2. 沟通与协作能力 3. 适应工作环境压力"
+          ]
+        },
+        "salary_range": "应届生：月薪 5000-7000 元 1-3 年经验：月薪 7000-10000 元 5 年以上经验：月薪 10000-15000 元",
+        "industry": "水利、环境和公共设施管理业",
+        "career_path": "公共设施管理专员 → 公共设施管理主管 → 公共设施管理经理 → 公共设施管理总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.13.3 - **原文引用:** “设计适合公共设施管理部门的薪酬福利体系”",
+        "selection_reason": "`扩展层(综合得分:60分)。依据: 报告中公共事业领域的管理岗位(§4.13.3)，其HR管理职能与事业单位类似，具有一定的公共服务属性。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "job_058",
+      "name": "社区服务专员",
+      "layer": 2,
+      "type": "job",
+      "sequence": 58,
+      "job_info": {
+        "responsibilities": [
+          "负责社区服务中心的人力资源规划和人员配置",
+          "制定社区服务员工招聘计划和策略",
+          "组织社区服务员工培训和发展活动",
+          "建立和完善社区服务中心绩效管理体系",
+          "处理社区服务行业特殊的员工关系问题"
+        ],
+        "requirements": {
+          "education": "本科及以上，人力资源管理、社区管理等相关专业",
+          "experience": "2-3年及以上",
+          "skills": [
+            "1. 熟悉社区服务行业特点 2. 沟通与协作能力 3. 抗压能力"
+          ]
+        },
+        "salary_range": "应届生：月薪 4000-6000 元 1-3 年经验：月薪 6000-9000 元 5 年以上经验：月薪 9000-15000 元",
+        "industry": "居民服务、修理和其他服务业",
+        "career_path": "社区服务专员 → 社区服务主管 → 社区服务经理 → 社区服务总监",
+        "demand_frequency": ""
+      },
+      "source_info": {
+        "primary_source": "**来源:** `《人力资源管理》课程行业与岗位研究报告.md`, §4.14.3 - **原文引用:** “建立和完善社区服务中心绩效管理体系”",
+        "selection_reason": "`扩展层(综合得分:58分)。依据: 报告中最基层的HR管理应用岗位之一(§4.14.3)，与社会组织HR类似，但更偏向一线服务，是对学生实践能力的锻炼。`"
+      },
+      "display_info": {
+        "color": "#10b981",
+        "size": 20,
+        "icon": "briefcase"
+      }
+    },
+    {
+      "id": "industry_001",
+      "name": "**制造业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 1,
+      "industry_info": {
+        "definition": "国民经济的主体，是立国之本、兴国之器、强国之基。核心业务包括装备制造、特钢材料生产、机器人制造等。",
+        "chain_position": "上游/基础 - 为几乎所有其他行业提供生产资料、设备和消费品。",
+        "scale_trend": "2024年全部工业增加值40.5万亿元，总体规模连续15年全球第一。规模以上装备制造业增加值同比增长7.7%。",
+        "talent_demand": "高技能人才、生产管理人才、研发工程师。面临“招工难”、“留人难”问题。",
+        "geographic_distribution": "苏南特钢材料集群、山东济德泰安全应急装备集群、京津冀产业集群（如集成电路、智能网联新能源汽车）等。",
+        "major_companies": "产业集群化明显，如苏南特钢材料集群拥有近600家规上企业和40余家上市企业。",
+        "development_trend": "1. 智能制造技术快速发展 2. 人工智能与机器人产业融合 3. 智能工厂能效优化",
+        "policy_environment": "1.《中国制造2025》推动转型升级 2.《关于加强人力资源服务助力制造业高质量发展的意见》 3. 国家实施“科技产业金融一体化”专项",
+        "selection_reason": "**核心层(综合得分: 98分)。** 依据: 报告§3.1描述为国民经济“主体”、“立国之本”，市场规模达40.5万亿，连续15年全球第一，人才需求面临“招工难”问题。",
+        "source_quote": "**来源:** 报告§3.1 - **原文引用:** “2024年，我国全部工业增加值完成 40.5 万亿元，制造业总体规模连续 15 年全球第一”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_002",
+      "name": "**信息传输、软件和信息技术服务业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 2,
+      "industry_info": {
+        "definition": "核心业务包括软件开发、信息技术服务、云计算、大数据服务、集成电路设计等。",
+        "chain_position": "中游/赋能 - 为各行各业的数字化转型提供技术支持和服务。上游为硬件制造，下游为所有应用行业。",
+        "scale_trend": "2024年软件业务收入137276亿元，同比增长10.0%；利润总额16953亿元，同比增长8.7%。",
+        "talent_demand": "软件开发、数据分析、人工智能等领域的技术人才。行业技术更新快，人才需求变化大。",
+        "geographic_distribution": "京津冀（新一代信息技术、集成电路、人工智能）、上海（集成电路）、深圳（新一代信息通信）、南京和成都（软件和信息服务）等。",
+        "major_companies": "产业高度集聚于一线和新一线城市，形成了多个国家级产业集群。",
+        "development_trend": "1. 人工智能技术应用广泛 2. 云计算、大数据服务持续增长 3. 集成电路设计收入增长迅速 (16.4%)",
+        "policy_environment": "1. 设立600亿元人工智能基金 2. 制定40余项行业关键标准 3. 实施促进数字经济发展政策",
+        "selection_reason": "**核心层(综合得分: 97分)。** 依据: 报告§3.2描述其拥有超13万亿的庞大市场规模和10%的稳定增长，技术迭代快，人才是核心驱动力，政策支持力度大。",
+        "source_quote": "**来源:** 报告§3.2 - **原文引用:** “2024年，我国软件业务收入137276亿元，同比增长10.0%；利润总额16953亿元，同比增长8.7%”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_003",
+      "name": "**金融业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 3,
+      "industry_info": {
+        "definition": "核心业务包括银行业、证券业、保险业等。在国民经济中负责资金融通、风险管理等。",
+        "chain_position": "中游/服务 - 服务于个人及各行各业的资金需求和风险管理。上游为实体经济，下游为投资者和消费者。",
+        "scale_trend": "2024年证券行业净利润1672.6亿元，同比增长21.3%。六大国有银行2024年日赚38.4亿元，合计归母净利润1.4万亿。",
+        "talent_demand": "金融分析、风险管理、投资银行等领域的专业人才。",
+        "geographic_distribution": "北京、上海、深圳是金融机构总部集聚地。上海陆家嘴、北京金融街、深圳福田等形成金融产业集群。",
+        "major_companies": "以大型国有银行和头部券商为主导，竞争激烈，同时金融科技公司作为新兴力量加入竞争。",
+        "development_trend": "1. 金融科技(FinTech)快速发展 2. 人工智能、大数据在风控等领域应用深化 3. 金融机构加大科技投入",
+        "policy_environment": "1. 金融监管持续加强 2. 推动金融开放 3. 鼓励金融创新和金融科技发展",
+        "selection_reason": "**核心层(综合得分: 95分)。** 依据: 报告§3.3描述其为支柱产业，具有万亿级利润规模和高盈利能力，对高精尖专业人才需求迫切。",
+        "source_quote": "**来源:** 报告§3.3 - **原文引用:** “2024年六大国有银行合计实现营业收入3.52万亿，合计实现归母净利润1.4万亿，日赚38.4亿元”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_004",
+      "name": "**建筑业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 4,
+      "industry_info": {
+        "definition": "国民经济的支柱产业之一，对经济增长、就业和财政收入具有重要贡献。核心业务为基础设施建设、房屋建筑等。",
+        "chain_position": "下游/应用 - 主要承接房地产、交通、水利等行业的建设需求。上游为建材、机械设备制造业。",
+        "scale_trend": "报告中描述为“随着新型城镇化和基础设施建设的推进，建筑业保持稳定增长”，但未提供具体规模数据。",
+        "talent_demand": "建筑工程师、项目经理、施工管理人员等专业人才。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市建筑业发达，聚集了大量建筑企业总部。企业主要分布在工程项目集中的地区。",
+        "major_companies": "市场由大型国有建筑集团和众多民营建筑企业构成，市场集中度受地域和项目类型影响。",
+        "development_trend": "1. 建筑信息模型(BIM)技术广泛应用 2. 装配式建筑技术发展 3. 智能建造技术应用增加",
+        "policy_environment": "1. 国家推进新型城镇化建设 2. 加强建筑市场监管 3. 推动绿色建筑发展",
+        "selection_reason": "**核心层(综合得分: 92分)。** 依据: 报告§3.19描述其为“国民经济的支柱产业之一”，与国家重大战略紧密相连，对专业技术和管理人才需求量大。",
+        "source_quote": "**来源:** 报告§3.19 - **原文引用:** “建筑业是国民经济的支柱产业之一，对经济增长、就业和财政收入具有重要贡献。2024年，随着新型城镇化和基础设施建设的推进，建筑业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_005",
+      "name": "**医疗健康行业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 5,
+      "industry_info": {
+        "definition": "核心业务包括医疗服务、医药制造、医疗器械制造、精准医疗等。",
+        "chain_position": "综合型 - 包含上游（医药、器械制造）、中游（医疗服务）和下游（药品零售、健康管理）。",
+        "scale_trend": "2024年中国医疗服务市场规模已突破8万亿元，年复合增长率达9.2%。医药行业市场规模约1.9-2.5万亿元。",
+        "talent_demand": "医生、护士、药师等专业技术人才和医院管理人员。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市医疗资源丰富。产业集群包括北京中关村生命科学园、上海张江药谷等。",
+        "major_companies": "公立医院占主导地位，民营医疗机构快速发展。医药和器械领域市场参与者众多，竞争激烈。",
+        "development_trend": "1. 精准医疗技术快速发展 2. 远程医疗和互联网医疗服务广泛应用 3. 医疗人工智能技术应用增加",
+        "policy_environment": "1. 国家推进医药卫生体制改革 2. 推动分级诊疗制度建设 3. 加强医疗行业监管",
+        "selection_reason": "**核心层(综合得分: 90分)。** 依据: 报告§3.5描述其市场规模超8万亿，增长率高达9.2%，是社会刚需行业，对高水平专业人才有持续且大量的需求。",
+        "source_quote": "**来源:** 报告§3.5 - **原文引用:** “2024年中国医疗服务市场规模已突破8万亿元，年复合增长率达9.2%”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_006",
+      "name": "**交通运输、仓储和邮政业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 6,
+      "industry_info": {
+        "definition": "国民经济的基础性产业，对经济发展和社会运行具有重要支撑作用。核心业务包括公路铁路航空运输、仓储管理、快递物流等。",
+        "chain_position": "中游/服务 - 连接生产与消费的关键环节。上游为制造业（运输工具），下游为批发零售业、电商及个人消费者。",
+        "scale_trend": "报告描述为“随着电商和物流行业的快速发展，该行业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "运输司机、仓储管理人员、物流工程师等专业人才。",
+        "geographic_distribution": "北京、上海、广州、深圳、郑州、武汉等城市成为物流枢纽和交通中心。快递企业主要集中在北京、上海、杭州、深圳等城市。",
+        "major_companies": "市场由数家大型快递物流巨头主导，同时存在大量中小型物流公司，竞争集中在成本、效率和服务上。",
+        "development_trend": "1. 智慧物流概念兴起，物联网、大数据、AI应用增加 2. 自动驾驶技术在运输领域探索应用 3. 智能仓储和配送技术提升效率",
+        "policy_environment": "1. 国家促进物流业降本增效 2. 加强交通运输安全监管 3. 支持绿色物流发展",
+        "selection_reason": "**核心层(综合得分: 88分)。** 依据: 报告§3.8及§3.20描述为“国民经济的基础性产业”，是经济运行的重要支撑，受电商驱动保持稳定增长，人才需求广泛。",
+        "source_quote": "**来源:** 报告§3.8 - **原文引用:** “交通运输、仓储和邮政业是国民经济的基础性产业，对经济发展和社会运行具有重要支撑作用。2024年，随着电商和物流行业的快速发展，该行业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_007",
+      "name": "**批发和零售业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 7,
+      "industry_info": {
+        "definition": "国民经济的重要组成部分，连接生产和消费。核心业务包括商品批发、百货零售、超市、电商等。",
+        "chain_position": "下游/渠道 - 直接面向终端消费者，是商品流通的末端环节。上游为制造业和农林牧渔业。",
+        "scale_trend": "2024年，批发和零售业在GDP中的占比约为9.8%，保持稳定增长。",
+        "talent_demand": "销售、市场营销、客户服务等领域的人才。",
+        "geographic_distribution": "一线城市商业发达，聚集了大量零售企业总部。电子商务企业主要集中在北京、上海、杭州、深圳等互联网产业发达城市。",
+        "major_companies": "线上电商巨头与线下实体零售企业并存，线上线下融合是主要竞争趋势。",
+        "development_trend": "1. 新零售模式快速发展，线上线下融合 2. 人工智能、大数据在客户分析、库存管理中应用深化 3. 移动支付、智能收银等技术提升效率",
+        "policy_environment": "1. 国家促进消费升级 2. 加强消费者权益保护 3. 支持传统零售企业数字化转型",
+        "selection_reason": "**核心层(综合得分: 86分)。** 依据: 报告§3.6描述其占GDP近10%，是连接生产和消费的重要环节，业态创新活跃（新零售），对销售和营销类人才需求巨大。",
+        "source_quote": "**来源:** 报告§3.6 - **原文引用:** “2024年，批发和零售业在GDP中的占比约为9.8%，保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_008",
+      "name": "**科学研究和技术服务业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 8,
+      "industry_info": {
+        "definition": "推动科技创新和产业升级的重要力量。核心业务包括基础科学研究、应用技术开发、专业技术服务等。",
+        "chain_position": "上游/源头 - 为各行各业的技术进步和创新提供源动力。下游为技术应用和产业化。",
+        "scale_trend": "报告描述为“随着国家创新驱动发展战略的深入实施，该行业保持快速增长”，未提供具体规模数据。",
+        "talent_demand": "科研人员、技术专家和项目管理人员。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市科研资源丰富，聚集了大量科研机构和高新技术企业。中关村、张江等区域形成科技创新集群。",
+        "major_companies": "以国家级科研院所、高等院校和大型企业的研发部门为主体，竞争核心是科研实力和创新能力。",
+        "development_trend": "1. 人工智能、大数据在科研领域的应用深化 2. 跨学科研究和技术融合趋势明显 3. 科研管理信息化水平提升",
+        "policy_environment": "1. 国家实施创新驱动发展战略，加大科技投入 2. 完善科技评价体系 3. 推动科技成果转化，促进产学研结合",
+        "selection_reason": "**核心层(综合得分: 85分)。** 依据: 报告§3.12描述其是推动创新的重要力量，在国家战略驱动下“快速增长”，对顶尖科研和技术人才有强烈需求。",
+        "source_quote": "**来源:** 报告§3.12 - **原文引用:** “科学研究和技术服务业是推动科技创新和产业升级的重要力量。2024年，随着国家创新驱动发展战略的深入实施，该行业保持快速增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_009",
+      "name": "**电力、热力、燃气及水生产和供应业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 9,
+      "industry_info": {
+        "definition": "国民经济的基础性产业，对经济发展和社会运行具有重要支撑作用。核心业务为电力、热力、燃气、水的生产和供应。",
+        "chain_position": "基础/公用事业 - 为所有行业和居民生活提供基础能源和资源。",
+        "scale_trend": "报告描述为“随着能源结构调整和环保要求提高，该行业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "电力工程师、燃气技术人员、水处理专家等专业人才。",
+        "geographic_distribution": "山西、内蒙古、陕西等能源大省形成了大型能源产业集群。各省市形成了区域性供应网络。",
+        "major_companies": "行业多由大型国有企业主导，具有较强的自然垄断属性，竞争主要体现在新能源领域。",
+        "development_trend": "1. 智能电网技术快速发展 2. 清洁能源技术应用广泛 3. 智慧水务技术发展",
+        "policy_environment": "1. 国家推进能源结构调整，促进清洁能源发展 2. 加强能源安全保障 3. 推动节能减排",
+        "selection_reason": "**核心层(综合得分: 84分)。** 依据: 报告§3.18描述为“国民经济的基础性产业”，是社会运行的生命线，行业稳定且在能源转型下有新的发展机遇，对专业工程师需求稳定。",
+        "source_quote": "**来源:** 报告§3.18 - **原文引用:** “电力、热力、燃气及水生产和供应业是国民经济的基础性产业，对经济发展和社会运行具有重要支撑作用。2024年，随着能源结构调整和环保要求提高，该行业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_010",
+      "name": "**房地产业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 10,
+      "industry_info": {
+        "definition": "国民经济的支柱产业之一。核心业务包括房地产开发、销售、策划、物业管理等。",
+        "chain_position": "下游/应用 - 拉动建筑、建材、家居等多个上游产业，并衍生出物业管理等下游服务。",
+        "scale_trend": "报告描述为“2024年，中国房地产市场经历了调整期，行业整体规模有所收缩，但仍是重要的经济组成部分”。",
+        "talent_demand": "房地产开发、销售、策划、物业管理等领域的人才。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市房地产企业总部集聚，开发和销售活跃。",
+        "major_companies": "行业正经历调整，市场参与者众多，但头部房企占据较大市场份额，竞争格局正在重塑。",
+        "development_trend": "1. 智慧地产概念兴起 2. 房地产数字化营销和销售模式创新 3. BIM技术在设计和施工中应用深化",
+        "policy_environment": "1. 国家实施房地产市场调控政策 2. 推动保障性住房建设 3. 促进房地产行业转型升级",
+        "selection_reason": "**核心层(综合得分: 82分)。** 依据: 报告§3.7描述其为“支柱产业”，虽处“调整期”，但体量巨大，仍是重要经济组成部分，产业链长，带动就业广泛。",
+        "source_quote": "**来源:** 报告§3.7 - **原文引用:** “房地产业是国民经济的支柱产业之一，对经济增长、就业和财政收入具有重要贡献。2024年，中国房地产市场经历了调整期，行业整体规模有所收缩，但仍是重要的经济组成部分。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_011",
+      "name": "**教育行业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 11,
+      "industry_info": {
+        "definition": "核心业务包括学前教育、K12教育、高等教育、职业教育、在线教育等。",
+        "chain_position": "服务型 - 为个人和社会发展提供人力资本。上游为教材出版、教育技术，下游为各行各业的人才供给。",
+        "scale_trend": "2024年中国教育市场总规模超5000亿元，增长约10%。数字教育市场规模为4685亿元，同比增长13.35%。",
+        "talent_demand": "具有专业知识和教学能力的教师和教育管理人员。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市教育资源丰富，聚集了大量优质教育机构。在线教育企业集中于北京、上海、杭州等城市。",
+        "major_companies": "K12学科培训受政策影响格局重塑，素质教育、职业教育和数字教育成为新的竞争赛道。",
+        "development_trend": "1. 数字教育技术快速发展 2. 在线教育平台和智能教学系统广泛应用 3. 人工智能在教育领域的应用增加",
+        "policy_environment": "1. \"双减\"政策严格限制K12学科类培训 2. 政策支持职业教育和在线教育发展 3. 加强对教育培训机构的监管",
+        "selection_reason": "**扩展层(综合得分: 80分)。** 依据: 报告§3.4描述其市场规模达数千亿且稳定增长，但受“双减”等政策影响巨大，行业格局处于变革期，相较于核心层稳定性稍弱。",
+        "source_quote": "**来源:** 报告§3.4 - **原文引用:** “2024年中国教育市场总规模达到了5000亿元以上，相比之前年度增长了约10%”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_012",
+      "name": "**公共管理、社会保障和社会组织**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 12,
+      "industry_info": {
+        "definition": "保障社会公平正义、维护社会稳定的重要力量。包括政府部门、事业单位、社会团体等。",
+        "chain_position": "服务/管理 - 为社会提供公共服务和管理。",
+        "scale_trend": "行业规模通常以财政预算和人员数量衡量，报告未提供具体市场化规模数据。",
+        "talent_demand": "主要通过公务员考试、事业单位招聘等方式选拔人才，需求稳定。",
+        "geographic_distribution": "北京作为首都，聚集了大量中央政府部门和国家级社会组织。地方政府部门和事业单位按照行政区划分布。",
+        "major_companies": "非市场化竞争，主要由各级政府和相关法规进行管理和组织。",
+        "development_trend": "1. 电子政务技术快速发展 2. 大数据、人工智能在公共服务和社会治理中应用深化 3. 社会保障信息化建设推进",
+        "policy_environment": "1. 国家推进政府职能转变，深化“放管服”改革 2. 加强公务员队伍建设 3. 推动社会组织健康发展",
+        "selection_reason": "**扩展层(综合得分: 75分)。** 依据: 报告§3.11描述其为社会稳定的重要力量，就业稳定，但非市场化运作，其发展逻辑和人才模式与企业部门差异较大，因此划为扩展层。",
+        "source_quote": "**来源:** 报告§3.11 - **原文引用:** “公共管理、社会保障和社会组织是保障社会公平正义、维护社会稳定的重要力量。该行业主要包括政府部门、事业单位、社会团体和社会组织等。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_013",
+      "name": "**采矿业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 13,
+      "industry_info": {
+        "definition": "国民经济的基础性产业，为制造业提供原材料。核心业务包括煤炭、有色金属、石油、天然气等矿产资源的开采。",
+        "chain_position": "上游/源头 - 为能源、制造、建筑等中下游产业提供基础原材料。",
+        "scale_trend": "报告描述为“随着全球经济复苏和国内需求增长，采矿业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "采矿工程师、地质勘探人员、矿山管理人员等专业人才。",
+        "geographic_distribution": "山西、内蒙古、陕西（煤炭），云南、江西、湖南（有色金属）等资源富集区形成产业集群。",
+        "major_companies": "行业受资源分布和开采许可限制，市场参与者多为大型国有矿业集团，具有一定的垄断性。",
+        "development_trend": "1. 智慧矿山技术快速发展 2. 绿色矿山技术发展 3. 矿山自动化、智能化水平提高",
+        "policy_environment": "1. 国家加强矿产资源管理 2. 推动绿色矿山建设 3. 加强安全生产监管",
+        "selection_reason": "**扩展层(综合得分: 72分)。** 依据: 报告§3.17描述其为“基础性产业”，重要性高，但相比核心层行业，其增长受资源和宏观经济影响大，且就业环境相对艰苦。",
+        "source_quote": "**来源:** 报告§3.17 - **原文引用:** “采矿业是国民经济的基础性产业，为制造业提供原材料。2024年，随着全球经济复苏和国内需求增长，采矿业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_014",
+      "name": "**租赁和商务服务业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 14,
+      "industry_info": {
+        "definition": "现代服务业的重要组成部分，对促进企业发展和产业升级具有重要作用。核心业务包括设备租赁、咨询、法律、会计等。",
+        "chain_position": "服务型 - 为各行各业提供专业的辅助性服务。",
+        "scale_trend": "报告描述为“随着经济全球化和专业化分工的深入，该行业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "咨询顾问、市场营销、项目管理等领域的专业人才。",
+        "geographic_distribution": "北京、上海、广州、深圳等一线城市商务服务发达，聚集了大量专业服务机构。",
+        "major_companies": "市场高度分散，除少数大型国际咨询、会计公司外，存在大量中小型服务机构。",
+        "development_trend": "1. 共享经济模式在租赁领域应用深化 2. 大数据、AI在商务服务和咨询领域应用增加 3. 企业服务平台化、数字化趋势明显",
+        "policy_environment": "1. 国家促进服务业开放发展 2. 加强知识产权保护 3. 支持中小企业发展",
+        "selection_reason": "**扩展层(综合得分: 70分)。** 依据: 报告§3.13描述其为“现代服务业”的重要部分，稳定增长，但行业较为分散，市场规模的集中度不如核心产业。",
+        "source_quote": "**来源:** 报告§3.13 - **原文引用:** “租赁和商务服务业是现代服务业的重要组成部分，对促进企业发展和产业升级具有重要作用。2024年，随着经济全球化和专业化分工的深入，该行业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_015",
+      "name": "**住宿和餐饮业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 15,
+      "industry_info": {
+        "definition": "服务行业的重要组成部分，对促进消费和就业具有重要作用。核心业务为酒店住宿、餐饮服务等。",
+        "chain_position": "下游/消费 - 直接面向个人消费者和商务旅客。上游为农产品、食品加工、酒店用品等。",
+        "scale_trend": "报告描述为“2024年，随着国内旅游市场的恢复和消费升级，该行业呈现良好的发展态势”，未提供具体规模数据。",
+        "talent_demand": "酒店管理人员、厨师、服务员等专业人才。",
+        "geographic_distribution": "一线城市和旅游城市酒店和餐饮企业密集。特色餐饮在各地形成产业集群，如成都的川菜产业集群。",
+        "major_companies": "市场竞争充分，连锁品牌和大量独立中小企业并存，进入门槛相对较低。",
+        "development_trend": "1. 智慧酒店概念兴起 2. 移动支付、在线预订等技术提升效率 3. 餐饮智能化技术应用",
+        "policy_environment": "1. 国家促进旅游业和餐饮业发展 2. 加强食品安全监管 3. 支持绿色饭店和绿色餐饮发展",
+        "selection_reason": "**扩展层(综合得分: 68分)。** 依据: 报告§3.9描述其对消费和就业作用重要，但行业利润率相对较低，人员流动性大，HR管理挑战大，市场规模虽大但企业平均规模较小。",
+        "source_quote": "**来源:** 报告§3.9 - **原文引用:** “住宿和餐饮业是服务行业的重要组成部分，对促进消费和就业具有重要作用。2024年，随着国内旅游市场的恢复和消费升级，该行业呈现良好的发展态势。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_016",
+      "name": "**水利、环境和公共设施管理业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 16,
+      "industry_info": {
+        "definition": "保障生态安全和城市运行的重要产业。核心业务包括水利工程、环境监测与治理、城市公共设施管理等。",
+        "chain_position": "基础/公用事业 - 为城市和社会提供水利、环保和公共设施保障。",
+        "scale_trend": "报告描述为“随着国家生态文明建设的深入推进，该行业保持较快增长”，未提供具体规模数据。",
+        "talent_demand": "水利工程师、环境监测人员、公共设施管理人员等专业人才。",
+        "geographic_distribution": "一线城市管理水平较高，聚集相关企业和机构。各省市形成区域性环保产业园区和水利工程基地。",
+        "major_companies": "行业受政策和政府项目驱动明显，参与者包括国有企业和专业的环保技术公司。",
+        "development_trend": "1. 智慧环保技术快速发展 2. 水利工程智能化技术提升效率 3. 城市公共设施智能化管理水平提高",
+        "policy_environment": "1. 国家推进生态文明建设 2. 加大水利基础设施建设投入 3. 推动城市公共设施建设和管理创新",
+        "selection_reason": "**扩展层(综合得分: 67分)。** 依据: 报告§3.14描述其在政策驱动下“较快增长”，但其发展依赖于政府投资，市场化程度和规模相较于核心产业有差距。",
+        "source_quote": "**来源:** 报告§3.14 - **原文引用:** “水利、环境和公共设施管理业是保障生态安全和城市运行的重要产业。2024年，随着国家生态文明建设的深入推进，该行业保持较快增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_017",
+      "name": "**文化、体育和娱乐业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 17,
+      "industry_info": {
+        "definition": "满足人民精神文化需求的重要产业。核心业务包括影视制作、游戏开发、体育赛事运营、演艺娱乐等。",
+        "chain_position": "下游/消费 - 直接面向居民的精神文化消费。",
+        "scale_trend": "报告描述为“随着居民文化消费需求的提升，该行业保持较快增长”，未提供具体规模数据。",
+        "talent_demand": "文化创意、体育赛事、演艺娱乐等领域的专业人才。",
+        "geographic_distribution": "一线城市文化和体育资源丰富，聚集大量相关企业。影视、游戏企业主要集中在北京、上海、杭州、深圳等城市。",
+        "major_companies": "行业热点变化快，头部效应明显，但中小型创新企业众多，竞争激烈。",
+        "development_trend": "1. 数字内容创作技术快速发展（VR/AR） 2. 互联网和移动技术应用深化 3. 体育科技应用增加",
+        "policy_environment": "1. 国家促进文化产业和体育产业发展 2. 加强文化市场监管 3. 支持文化创意和体育创新",
+        "selection_reason": "**扩展层(综合得分: 65分)。** 依据: 报告§3.10描述其“较快增长”，但市场受众偏好和政策影响大，具有一定不确定性，整体规模和经济支柱作用不及核心产业。",
+        "source_quote": "**来源:** 报告§3.10 - **原文引用:** “文化、体育和娱乐业是满足人民精神文化需求的重要产业，对提升文化软实力和促进经济增长具有重要作用。2024年，随着居民文化消费需求的提升，该行业保持较快增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_018",
+      "name": "**农林牧渔业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 18,
+      "industry_info": {
+        "definition": "国民经济的基础产业，保障国家粮食安全和农产品供给。核心业务为种植、养殖、林业、渔业及农产品初加工。",
+        "chain_position": "上游/源头 - 为食品加工、餐饮、零售等行业提供原材料。",
+        "scale_trend": "报告描述为“随着乡村振兴战略的深入实施，该行业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "农业技术人员、养殖专家、农产品加工等领域的专业人才。",
+        "geographic_distribution": "东北、华北、长江流域和珠江流域是重要农业产区。各省市形成区域性特色农产品产业集群。",
+        "major_companies": "产业集中度较低，以小农经济和家庭农场为主，但规模化、产业化的龙头企业正在发展。",
+        "development_trend": "1. 智慧农业技术快速发展 2. 农业机械化、自动化水平提高 3. 农产品质量安全追溯技术发展",
+        "policy_environment": "1. 国家实施乡村振兴战略 2. 加强农业支持保护 3. 推动农业科技创新",
+        "selection_reason": "**扩展层(综合得分: 62分)。** 依据: 报告§3.16描述其为“基础产业”，战略地位重要，但其组织化和现代化程度相对较低，人力资源管理的实践广度和深度与核心产业有差距。",
+        "source_quote": "**来源:** 报告§3.16 - **原文引用:** “农林牧渔业是国民经济的基础产业，对保障国家粮食安全和农产品供给具有重要作用。2024年，随着乡村振兴战略的深入实施，该行业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    },
+    {
+      "id": "industry_019",
+      "name": "**居民服务、修理和其他服务业**",
+      "layer": 3,
+      "type": "industry",
+      "sequence": 19,
+      "industry_info": {
+        "definition": "满足居民日常生活需求的重要行业。核心业务包括家政、维修、美容美发、社区服务等。",
+        "chain_position": "下游/消费 - 直接服务于居民的日常生活。",
+        "scale_trend": "报告描述为“随着居民生活水平的提高和消费升级，该行业保持稳定增长”，未提供具体规模数据。",
+        "talent_demand": "家政服务、维修技术、美容美发等领域的专业人才。",
+        "geographic_distribution": "一线城市居民服务业发达。互联网居民服务平台主要集中在北京、上海、杭州、深圳等城市。",
+        "major_companies": "市场高度分散，以中小型企业和个体经营者为主，互联网平台正在整合部分市场。",
+        "development_trend": "1. 互联网平台在居民服务领域的应用深化 2. 移动支付、智能预约等技术提升效率 3. 智能家居和设备维修技术发展",
+        "policy_environment": "1. 国家促进服务业发展，推动规范化、标准化 2. 加强消费者权益保护 3. 支持传统服务业数字化转型",
+        "selection_reason": "**扩展层(综合得分: 60分)。** 依据: 报告§3.15描述其为满足居民生活需求的重要行业，但市场极度分散，企业规模小，人力资源管理不成体系，与课程知识体系的宏观应用关联度较低。",
+        "source_quote": "**来源:** 报告§3.15 - **原文引用:** “居民服务、修理和其他服务业是满足居民日常生活需求的重要行业，对促进就业和提高居民生活质量具有重要作用。2024年，随着居民生活水平的提高和消费升级，该行业保持稳定增长。”。"
+      },
+      "display_info": {
+        "color": "#f59e0b",
+        "size": 24,
+        "icon": "building"
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "link_job_002_industry_001",
+      "source": "job_002",
+      "target": "industry_001",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为制造业企业人力资源管理的基础岗位，覆盖所有HR职能模块，是维持企业基本运作和人员管理的核心，需求普遍且量大。",
+        "lifecycle_stage": "**成熟期**。此岗位是企业HR部门的标配，职能成熟稳定，是所有HR职业发展的起点。",
+        "geographic_impact": "岗位需求跟随制造业集群分布，在苏南、山东、京津冀等报告提及的工业重镇需求高度集中。",
+        "policy_impact": "《关于加强人力资源服务助力制造业高质量发展的意见》等政策，推动企业规范化管理，直接增加了对此类执行层基础岗位的需求。",
+        "competition_impact": "制造业面临的“招工难”、“留人难”问题，加大了人力资源专员在招聘执行、员工关系维护、手续办理上的工作压力，要求其具备高效的执行力和优秀的沟通协调能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_008_industry_001",
+      "source": "job_008",
+      "target": "industry_001",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为生产一线的核心管理岗位，直接负责人员管理和工作安排，是确保生产计划达成的关键角色，在制造业中需求密度极高。",
+        "lifecycle_stage": "**成熟期**。制造业的核心在于生产，生产主管是生产管理体系中不可或缺的一环，岗位需求长期稳定。",
+        "geographic_impact": "岗位需求与制造业生产基地高度一致，在长三角、珠三角、京津冀等工业重镇尤为集中。",
+        "policy_impact": "《中国制造2025》推动智能制造转型，对生产主管的领导力、组织协调能力和技术理解力提出更高要求，需要其组织员工进行新技能培训。",
+        "competition_impact": "制造业企业间的效率和成本竞争，直接转化为对生产主管在提升生产效率、控制生产成本、实施绩效管理和激励方面的压力与要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_007_industry_001",
+      "source": "job_007",
+      "target": "industry_001",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。随着智能制造转型，企业为培养高技能人才，对员工培训的投入加大，使得培训专员的需求显著上升。",
+        "lifecycle_stage": "**成长期**。在“智能制造”和产业升级背景下，该岗位职责从传统技能培训向新技术、新工艺培训拓展，重要性快速成长，需求旺盛。",
+        "geographic_impact": "岗位需求集中在正在进行产业升级和技术改造的制造业集群，如报告§3.1中提到的苏南、山东、京津冀等地。",
+        "policy_impact": "国家层面“推动人力资源服务业和制造业融合发展”的政策，直接鼓励企业加强员工培训，从而增加了对培训专员的需求。",
+        "competition_impact": "企业为在技术变革中保持竞争优势，必须培养“大量高技能人才”，这要求培训专员能够精准分析培训需求，并开发、实施与新技术相关的培训项目。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_006_industry_001",
+      "source": "job_006",
+      "target": "industry_001",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。随着制造业向“智能制造”转型，对机器人、人工智能、软件开发等技术人才的需求增加，进而催生了对能够识别和招聘此类人才的专业招聘专员的需求。",
+        "lifecycle_stage": "**导入期到成长期**。传统制造业对此岗位需求较少，但随着技术密集型制造企业（如机器人、智能装备）的增多，该岗位需求正在快速增长。",
+        "geographic_impact": "岗位需求更多集中在京津冀、苏南等同时拥有先进制造业和信息技术产业集群的地区，因为这些地区人才供给和产业需求匹配度更高。",
+        "policy_impact": "《中国制造2025》和“科技产业金融一体化”专项等政策，加速了制造业的技术升级，间接创造了对技术招聘专员的需求，以引进转型所需的关键技术人才。",
+        "competition_impact": "制造业企业在向智能制造转型时面临与其他高科技行业的人才竞争，这要求技术招聘专员必须了解技术岗位的市场行情和技能要求，以制定有竞争力的招聘策略。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_015_industry_001",
+      "source": "job_015",
+      "target": "industry_001",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。对于大型制造业企业，特别是装备制造业和拥有复杂产品线的企业，供应链管理是核心竞争力，因此需要专业的供应链HR来负责人力资源配置和发展。",
+        "lifecycle_stage": "**成长期**。随着制造业全球化布局和对供应链效率要求的提升，专门的供应链HR岗位逐渐从通用HR中分化出来，需求呈上升趋势。",
+        "geographic_impact": "该岗位需求集中在拥有大型制造业企业总部和完整产业链集群的地区，如长三角和珠三角。",
+        "policy_impact": "国家推动制造业高质量发展的政策，强调产业链、供应链的安全与效率，提升了对供应链管理人才及相应HR管理岗位的重视。",
+        "competition_impact": "制造业企业间的竞争越来越体现为供应链的竞争，这要求供应链HR能更好地进行人才规划、关键岗位招聘和人才梯队建设，以支持供应链的稳定和高效运作。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_001_industry_002",
+      "source": "job_001",
+      "target": "industry_002",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。该行业技术更新快、竞争激烈，要求HR深入业务，提供战略支持。HRBP是实现这一目标的核心岗位，需求非常旺盛。",
+        "lifecycle_stage": "**成长期到成熟期**。HRBP模式在IT行业已被广泛采用并证实有效，正从头部企业向更多中小型企业普及，岗位需求持续增长。",
+        "geographic_impact": "岗位高度集中于该行业的聚集地，如北京、上海、深圳、杭州、南京、成都等，与国家级软件和信息服务集群的分布完全一致。",
+        "policy_impact": "国家促进数字经济发展的政策，推动了行业扩张，加剧了人才竞争，从而强化了企业对能够深入业务、保留核心人才的HRBP岗位的需求。",
+        "competition_impact": "行业内对技术人才的激烈争夺，要求HRBP不仅要懂HR，还要深刻理解业务和技术，以便更有效地进行人才规划、绩效激励和组织文化建设。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_006_industry_002",
+      "source": "job_006",
+      "target": "industry_002",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。作为技术驱动型行业，人才招聘是企业发展的生命线。技术招聘专员是人才引进的执行者，需求密度极大。",
+        "lifecycle_stage": "**成熟期**。在IT行业，技术招聘是最高频和最核心的HR职能之一，该岗位已成为所有IT公司HR部门的标配，需求长期稳定且巨大。",
+        "geographic_impact": "岗位需求与IT行业地域分布高度一致，绝大部分岗位集中在北京、上海、深圳、杭州等互联网和软件产业发达城市。",
+        "policy_impact": "国家对人工智能、集成电路等领域的资金和政策支持，直接催生了大量相关技术岗位的招聘需求，从而推高了对技术招聘专员的需求。",
+        "competition_impact": "行业内“抢人大战”是常态，要求技术招聘专员必须拥有丰富的招聘渠道，熟悉各类技术岗位的要求和市场薪酬，并具备优秀的沟通和谈判能力以吸引顶尖人才。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_005_industry_002",
+      "source": "job_005",
+      "target": "industry_002",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。该行业薪酬水平普遍较高且结构复杂（如股权激励），需要专业人员进行市场分析、体系设计和成本控制，以保持人才竞争力。",
+        "lifecycle_stage": "**成长期**。随着企业管理精细化和数据驱动决策的普及，该岗位从传统的薪酬专员向数据分析师角色演变，专业要求和重要性日益提升。",
+        "geographic_impact": "岗位主要集中在拥有大型IT企业总部的城市，如北京、上海、深圳、杭州，这些地方的人才竞争最为激烈，对薪酬设计的精细化要求也最高。",
+        "policy_impact": "政策鼓励创新，反映在人才激励上，使得股权激励、项目奖金等复杂薪酬工具被广泛使用，增加了对能够设计和管理这些方案的薪酬福利分析师的需求。",
+        "competition_impact": "激烈的人才竞争迫使企业必须提供有市场竞争力的薪酬包。这要求薪酬福利分析师能够进行精准的市场薪酬调研，并设计出既能吸引/保留人才又兼顾成本效益的薪酬方案。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_002_industry_002",
+      "source": "job_002",
+      "target": "industry_002",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为行业内数量庞大的中小企业和大型企业的基层HR力量，负责执行日常人事工作，是维持组织运作的基础，需求量大。",
+        "lifecycle_stage": "**成熟期**。虽然HRBP等岗位兴起，但执行层的人力资源专员在入离职办理、合同管理、社保等方面仍不可或缺，岗位需求稳定。",
+        "geographic_impact": "岗位分布与行业地域分布一致，在北京、上海、深圳、杭州等IT企业密集的城市需求量最大。",
+        "policy_impact": "促进数字经济发展的政策带来了大量初创公司的诞生，这些公司在发展初期就需要人力资源专员来处理基础人事事务。",
+        "competition_impact": "行业人员流动性相对较高，增加了人力资源专员在办理入离职手续、管理劳动合同方面的工作量。同时，高科技行业的员工对自身权益更为关注，也对专员的法规知识和沟通能力提出更高要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_007_industry_002",
+      "source": "job_007",
+      "target": "industry_002",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。行业技术迭代迅速，企业需要不断对员工进行技术和产品知识的更新培训，以保持竞争力，因此对培训专员有持续的需求。",
+        "lifecycle_stage": "**成长期**。随着行业发展和对人才能力要求的提高，培训的战略地位上升。培训专员的角色从组织活动向促进员工持续学习和能力提升转变。",
+        "geographic_impact": "岗位需求集中在IT人才密集的城市，如北京、上海、深圳、杭州，这些地方的企业更注重通过培训来提升员工能力和保留人才。",
+        "policy_impact": "国家推动关键标准制定和产业数字化转型，要求从业人员技能不断更新，这为企业内部的培训专员创造了持续的工作需求。",
+        "competition_impact": "激烈的市场竞争和快速的技术更新，要求培训专员能够紧跟行业趋势，设计和实施前沿的技术培训和软技能培训，以支持业务的快速发展。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_003_industry_003",
+      "source": "job_003",
+      "target": "industry_003",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为金融机构人力资源管理的核心岗位，全面负责规划、招聘、培训、绩效、薪酬等职能，是支持金融业务发展的关键。",
+        "lifecycle_stage": "**成熟期**。金融业作为成熟且规范的行业，其HR管理体系也相对完善，通用型HR岗位是机构的标配，需求稳定。",
+        "geographic_impact": "岗位高度集中在北京（金融街）、上海（陆家嘴）、深圳（福田）等国家级金融中心，这些地区聚集了绝大多数金融机构的总部。",
+        "policy_impact": "金融监管政策的持续加强，要求HR在招聘、绩效、员工行为管理等方面必须严格遵守合规要求，增加了工作的专业性和风险性。",
+        "competition_impact": "金融行业人才竞争激烈，且业务模式复杂，要求HR必须熟悉金融业务和各类金融人才的特点，以便制定有效的招聘和激励策略。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_004_industry_003",
+      "source": "job_004",
+      "target": "industry_003",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。金融业是典型的高薪行业，薪酬体系的设计和管理对人才吸引和激励至关重要。薪酬经理是制定和实施薪酬策略的核心决策者。",
+        "lifecycle_stage": "**成熟期**。在金融行业，薪酬管理一直是HR领域的核心与焦点，该岗位专业性强，发展成熟，是HR高阶职位的典型代表。",
+        "geographic_impact": "岗位需求与金融中心城市高度重合，主要集中在北京、上海、深圳，因为这些地区的金融机构薪酬市场化程度最高，竞争也最激烈。",
+        "policy_impact": "监管政策对金融机构薪酬（特别是高管薪酬和奖金递延）有严格规定，要求薪酬经理在设计方案时必须在激励性、市场竞争力和合规性之间找到平衡。",
+        "competition_impact": "行业内对顶尖人才的争夺直接体现在薪酬包的竞争上。薪酬经理需具备优秀的市场洞察和数据分析能力，并能设计复杂的激励工具（如股权激励），以支持公司的人才战略。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_019_industry_003",
+      "source": "job_019",
+      "target": "industry_003",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。金融行业是强监管行业，合规是所有业务的生命线。HR领域的合规（如劳动法、薪酬规定、从业人员行为规范）同样重要，因此合规专员需求量大。",
+        "lifecycle_stage": "**成熟期**。随着金融监管的不断强化，合规已成为金融机构的常设核心部门，HR合规岗位的专业性和重要性也日益稳固。",
+        "geographic_impact": "岗位需求集中在北京、上海、深圳等金融监管机构所在地和金融机构总部所在地。",
+        "policy_impact": "金融监管政策的持续加强和日益细化，是该岗位需求产生的直接驱动力。政策的任何变动都要求合规专员迅速解读并更新公司内部管理流程。",
+        "competition_impact": "行业内对违规行为的处罚严厉，直接影响公司声誉和业务。这要求合规专员必须具备极强的风险意识、专业性和原则性，以确保公司在人力资源管理方面不出现合规风险。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_006_industry_003",
+      "source": "job_006",
+      "target": "industry_003",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。金融科技（FinTech）的快速发展，使得金融机构对技术人才的需求激增，从而催生了对专业技术招聘专员的大量需求。",
+        "lifecycle_stage": "**成长期**。金融机构的技术团队在近几年迅速扩张，技术招聘职能也随之快速成长，正从通用HR招聘中分化为独立的专业岗位。",
+        "geographic_impact": "岗位需求集中在北京、上海、深圳等金融与科技均发达的城市，这些城市能同时提供金融场景和技术人才。",
+        "policy_impact": "国家鼓励金融创新的政策，以及对金融科技发展的支持，是金融机构加大技术投入、扩大技术招聘的宏观背景。",
+        "competition_impact": "传统金融机构在招聘技术人才时，面临着与一线互联网大厂的直接竞争。这要求技术招聘专员不仅要懂招聘，还要能有效传递金融行业的业务优势和职业发展前景。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_001_industry_003",
+      "source": "job_001",
+      "target": "industry_003",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。随着金融业务日益复杂和专业化，以及金融科技的深入融合，越来越多的金融机构开始引入HRBP模式，以更好地支持业务部门的人才管理需求。",
+        "lifecycle_stage": "**成长期**。HRBP模式在金融行业的应用晚于IT行业，但正在快速普及，尤其是在券商的投行、资管等核心业务部门以及金融科技子公司，岗位需求增长迅速。",
+        "geographic_impact": "岗位需求主要集中在北京、上海、深圳等大型金融机构总部所在地，这些机构的组织结构更复杂，更有条件和意愿推行HRBP模式。",
+        "policy_impact": "金融业务创新和混业经营的趋势，要求人力资源管理能更快速地响应业务变化，这推动了HRBP模式的引入，以便HR能贴近业务一线提供解决方案。",
+        "competition_impact": "金融行业内部不同业务线（如投行、研究、技术）的人才需求、工作模式、激励方式差异巨大，对HRBP的业务理解能力和综合解决方案能力提出了极高的要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_013_industry_004",
+      "source": "job_013",
+      "target": "industry_004",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。建筑业是劳动密集型和项目驱动型产业，人员管理复杂，对人力资源规划、招聘、员工关系和薪酬福利设计有大量基础性需求。",
+        "lifecycle_stage": "**成熟期**。作为支柱产业，建筑企业的人力资源管理部门是标准配置，通用HR岗位需求长期存在。",
+        "geographic_impact": "岗位需求集中在大型建筑企业总部聚集的一线城市（如北京、上海）以及全国范围内工程项目密集的地区。",
+        "policy_impact": "国家推进新型城镇化建设、加强建筑市场监管等政策，要求建筑企业提升管理水平，从而对HR的专业化、规范化管理能力提出了更高要求。",
+        "competition_impact": "建筑行业竞争激烈，利润空间受到挤压，这要求HR在薪酬成本控制、绩效管理以提升人效方面发挥更大作用。同时，人员流动性大、劳动关系复杂也对HR的员工关系处理能力构成挑战。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_016_industry_004",
+      "source": "job_016",
+      "target": "industry_004",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。建筑业以项目制为核心运作模式，项目经理是项目成功的关键，不仅负责工程管理，也全面负责项目团队的人员管理，是行业的核心需求岗位。",
+        "lifecycle_stage": "**成熟期**。项目经理是建筑行业最核心、最成熟的职业路径之一，需求量巨大且稳定。",
+        "geographic_impact": "岗位需求遍布全国各地的工程项目所在地，具有点状、分散但总量巨大的特点。",
+        "policy_impact": "新型城镇化和基础设施建设政策直接创造了大量的建筑项目，从而产生了对项目经理的持续性海量需求。",
+        "competition_impact": "激烈的项目竞标和严格的工期、成本、质量要求，对项目经理的综合管理能力（包括团队组建、绩效激励、沟通协调等HR相关技能）提出了极高的要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_036_industry_004",
+      "source": "job_036",
+      "target": "industry_004",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为连接项目经理和一线施工团队的桥梁，施工管理专员负责现场的人员、安全和进度管理，是确保项目顺利执行的基础管理岗位，需求量大。",
+        "lifecycle_stage": "**成熟期**。在任何建筑项目中，施工现场的管理都是必不可少的环节，该岗位需求稳定且普遍。",
+        "geographic_impact": "岗位需求完全跟随项目所在地，广泛分布于全国各地的建筑施工现场。",
+        "policy_impact": "“加强建筑市场监管”和“加强安全生产监管”等政策，强化了对施工现场规范化管理的要求，提升了施工管理专员在安全培训、合规操作等方面的重要性。",
+        "competition_impact": "项目的工期和安全压力，直接传递给施工管理专员。该岗位需要处理复杂的现场员工关系，并组织有效的技术和安全培训，对实操和应变能力要求高。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_011_industry_004",
+      "source": "job_011",
+      "target": "industry_004",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。房地产开发是建筑业最主要的需求来源之一。地产公司的HR部门直接参与到项目开发的人才招聘、团队组建和管理中，与建筑业联系紧密。",
+        "lifecycle_stage": "**成熟期**。地产HR是房地产业的成熟岗位，其工作与下游的建筑施工管理密切相关。",
+        "geographic_impact": "岗位需求集中在房地产企业总部聚集的一线和新一线城市。",
+        "policy_impact": "房地产调控政策影响地产公司的开发节奏和规模，进而影响其对建筑项目人才的需求，对地产HR的人力资源规划能力提出挑战。",
+        "competition_impact": "房地产市场的竞争格局，决定了地产公司对项目成本、开发速度的要求，这会传递到对建筑团队的管理上，需要地产HR与建筑企业HR协同工作。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_007_industry_004",
+      "source": "job_007",
+      "target": "industry_004",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。建筑业对安全生产和施工技能有极高的要求，需要通过大量培训来保障。因此，尤其在大型建筑集团，对培训专员有稳定需求。",
+        "lifecycle_stage": "**成长期**。随着BIM、装配式建筑等新技术应用，需要对大量现有人员进行技能更新培训，使培训专员的角色和需求进入成长期。",
+        "geographic_impact": "岗位主要分布在大型建筑企业总部及区域公司所在地，负责统筹区域内或集团内的培训计划。",
+        "policy_impact": "“推动绿色建筑发展”和“加强建筑市场监管”等政策，催生了大量关于新标准、新规范、新技术的培训需求。",
+        "competition_impact": "技术的不断进步（如BIM、智能建造）要求建筑工人更新技能，企业间的竞争也体现在员工技能水平上，这要求培训专员能组织有效的安全、技能和新技术培训。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_012_industry_005",
+      "source": "job_012",
+      "target": "industry_005",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。医院是人才密集型组织，医护人员的管理（招聘、培训、绩效、薪酬）专业且复杂，医院HR是维持医院正常运作和发展的核心支持岗位。",
+        "lifecycle_stage": "**成熟期**。在现代医院管理体系中，人力资源部是不可或缺的核心部门，岗位设置成熟，需求稳定。",
+        "geographic_impact": "岗位需求与优质医疗资源分布一致，高度集中在北京、上海、广州等一线城市的大型三甲医院和医疗集团。",
+        "policy_impact": "国家推进的公立医院改革、分级诊疗等政策，对医院的绩效管理、薪酬体系、人员配置等都提出了新的要求，加大了医院HR的工作难度和重要性。",
+        "competition_impact": "优质医疗人才稀缺且竞争激烈，对医院HR在人才招聘、培养和保留方面的专业能力提出了极高要求。同时，处理特殊的医患关系和医护人员高压工作下的员工关系，也是其核心挑战。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_022_industry_005",
+      "source": "job_022",
+      "target": "industry_005",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。医护人才是医疗服务行业的核心资源，人才的招聘是医院和医疗机构的最高优先级事务之一，因此对专业的招聘专员需求密度极大。",
+        "lifecycle_stage": "**成熟期**。在任何医疗机构中，医护人员招聘都是一个持续性的核心职能，该岗位已非常成熟，需求量大。",
+        "geographic_impact": "岗位需求与医疗机构分布一致，在一线城市和区域医疗中心的大型医院中尤为集中。",
+        "policy_impact": "分级诊疗等政策旨在优化医疗资源配置，可能会影响不同层级医院的人才招聘策略，如基层医疗机构对全科医生的招聘需求增加。",
+        "competition_impact": "顶尖医护人才的竞争异常激烈，要求招聘专员不仅要熟悉招聘流程，更要深刻理解不同科室、不同层级医护岗位的专业要求，并拥有广泛的行业人脉和招聘渠道。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_041_industry_005",
+      "source": "job_041",
+      "target": "industry_005",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。医疗技术日新月异，且行业对操作规范、服务质量有严格要求，需要对医护人员进行持续的专业培训和技能提升，因此培训专员岗位非常重要。",
+        "lifecycle_stage": "**成长期**。随着精准医疗、远程医疗等新技术发展和现代医院管理理念的普及，医院培训的内涵和外延不断扩大，岗位重要性进入成长期。",
+        "geographic_impact": "岗位需求主要集中在具备较强科研和教学实力的大型医院和医疗集团，如一线城市的教学医院和区域医疗中心。",
+        "policy_impact": "医药卫生体制改革和对医疗质量的持续关注，都要求医院加强对医护人员的规范化培训和继续教育，为培训专员创造了持续的需求。",
+        "competition_impact": "医疗行业的竞争在很大程度上是技术水平和人才能力的竞争，这要求医院培训专员能组织高水平的专业技术培训、服务流程培训和管理能力培训，以提升医院的整体竞争力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_006_industry_005",
+      "source": "job_006",
+      "target": "industry_005",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。随着“互联网+医疗”和医疗人工智能的发展，医疗机构和医药、器械企业对IT、大数据、AI等技术人才的需求日益增长，催生了对技术招聘专员的需求。",
+        "lifecycle_stage": "**成长期**。该岗位在医疗健康行业属于新兴岗位，随着行业数字化、智能化转型的深入，岗位需求正在快速增长。",
+        "geographic_impact": "岗位需求主要集中在北京、上海、深圳等医疗资源和科技创新资源均丰富的城市，特别是在中关村生命科学园、张江药谷等产业集群地带。",
+        "policy_impact": "国家支持“互联网+医疗”和精准医疗发展的政策，加速了技术与医疗的融合，从而为技术招聘专员创造了市场需求。",
+        "competition_impact": "医疗健康行业在招聘顶尖技术人才时，需要与薪酬更高的互联网行业竞争，这对技术招聘专员在行业前景描绘、岗位价值塑造方面的能力提出了更高要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_017_industry_005",
+      "source": "job_017",
+      "target": "industry_005",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。主要存在于医药和医疗器械制造企业中，负责研发人才的招聘、激励和发展。随着行业创新要求的提高，该岗位重要性凸显。",
+        "lifecycle_stage": "**成长期**。国家鼓励新药研发和高端医疗器械创新，使得相关企业的研发投入和团队规模持续扩大，对专业的研发团队HR的需求随之快速增长。",
+        "geographic_impact": "岗位需求集中在医药、医疗器械产业集群所在地，如上海张江药谷、江苏和广东的部分地区。",
+        "policy_impact": "推动科技成果转化和鼓励创新的政策，直接利好医药研发企业，要求其HR能够建立有效的激励机制（如项目奖金、股权激励）来激发科研人员的创新活力。",
+        "competition_impact": "医药研发领域的竞争核心是创新能力和研发管线，对顶尖科研人才的争夺异常激烈。这要求研发团队HR深刻理解研发流程，并能为科学家和技术专家提供有吸引力的事业平台和激励方案。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_014_industry_006",
+      "source": "job_014",
+      "target": "industry_006",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。物流行业是劳动密集型产业，人员招聘、培训、薪酬和员工关系管理任务繁重，对通用型HR的需求量大。",
+        "lifecycle_stage": "**成熟期**。作为行业的核心支持职能，物流HR岗位已非常成熟，是各大中型物流企业的标准配置。",
+        "geographic_impact": "岗位需求广泛分布于全国，但在北京、上海、广州、郑州、武汉等交通枢纽城市和物流中心更为集中。",
+        "policy_impact": "国家促进物流业“降本增效”的政策，要求物流HR在人力成本控制、人效提升方面做出贡献，例如通过优化排班、改进计件薪酬方案等。",
+        "competition_impact": "物流市场竞争激烈，价格战频发，直接影响企业的利润空间。这要求物流HR在设计薪酬体系和进行人员配置时，必须高度关注成本效益。同时，一线员工流动性大，对招聘效率和员工关系管理提出巨大挑战。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_015_industry_006",
+      "source": "job_015",
+      "target": "industry_006",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。在大型物流企业和与制造业、零售业深度融合的供应链服务企业中，需要更具战略眼光的供应链HR来整合端到端的人力资源。",
+        "lifecycle_stage": "**成长期**。随着企业从关注单一的物流环节转向关注整个供应链的效率和韧性，专业的供应链HR岗位需求正在快速增长。",
+        "geographic_impact": "岗位需求主要集中在拥有大型制造业、零售业客户总部的城市，以及全球供应链的关键节点城市。",
+        "policy_impact": "国家推动高质量发展和产业链安全的政策，提升了供应链管理的战略地位，也相应地提升了对供应链人力资源管理专业性的要求。",
+        "competition_impact": "现代企业的竞争是供应链的竞争。这要求供应链HR不仅要负责人事工作，还要能理解供应链各环节的业务特点和人才需求，以支持供应链的整体优化和风险管理。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_047_industry_006",
+      "source": "job_047",
+      "target": "industry_006",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。快递业是典型的劳动密集型行业，拥有数百万一线从业人员，人员管理极为复杂，对能够处理大规模招聘、计件薪酬、高流动性员工关系的HR需求极大。",
+        "lifecycle_stage": "**成熟期**。快递业的HR管理模式已经非常成熟，尤其在招聘、薪酬和员工关系模块，形成了鲜明的行业特点。",
+        "geographic_impact": "岗位需求遍布全国，但总部及区域总部的HR岗位集中在北京、上海、杭州等快递企业总部所在地。",
+        "policy_impact": "加强交通运输安全监管和支持绿色物流发展的政策，要求快递企业HR组织进行相关的安全和环保操作培训。",
+        "competition_impact": "市场由几大巨头主导，竞争主要体现在价格、速度和服务上，这直接传导至对一线员工的成本控制和效率要求上。快递HR需处理大量劳动密集型岗位的薪酬激励和员工关系问题。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_040_industry_006",
+      "source": "job_040",
+      "target": "industry_006",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。仓储是物流的核心环节之一，仓储管理专员负责现场的人员、货物和设备管理，是确保仓储中心高效运作的基础岗位，需求量大。",
+        "lifecycle_stage": "**成熟期**。该岗位在传统仓储中已很成熟。随着“智慧物流”兴起，其职责正向管理自动化设备和数据分析演进，进入新的发展阶段。",
+        "geographic_impact": "岗位需求与物流园区和配送中心的分布一致，广泛分布于各大城市的近郊和交通枢纽地区。",
+        "policy_impact": "支持绿色物流和智能仓储发展的政策，推动企业对仓库进行改造升级，也要求仓储管理专员学习和掌握新的管理技能和技术。",
+        "competition_impact": "电商的快速发展对仓储的周转效率和准确性提出了极高要求。这要求仓储管理专员能够有效管理团队，实施精确的绩效考核，并组织员工进行技能培训以适应自动化设备。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_052_industry_006",
+      "source": "job_052",
+      "target": "industry_006",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。运输是物流的关键执行环节，调度专员负责车辆、司机等核心资源的规划和调度，并涉及对司机的人员管理，是保障运输网络正常运行的中枢岗位。",
+        "lifecycle_stage": "**成熟期**。运输调度是物流行业的传统核心岗位，需求稳定。随着物联网、大数据技术的应用，其工作方式正在向智能化、数据化转型。",
+        "geographic_impact": "岗位需求广泛分布于全国各地的物流公司和运输车队中。",
+        "policy_impact": "“降本增效”和“安全监管”政策是影响该岗位工作的两大核心因素，要求调度专员在保证安全的前提下，通过优化线路、提高满载率等方式控制成本。",
+        "competition_impact": "运输行业的成本竞争非常激烈，油价、路桥费、人力成本的波动都直接影响利润。这要求调度专员具备极强的成本意识和高效的资源调配能力，并通过有效的绩效管理来激励司机。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_023_industry_007",
+      "source": "job_023",
+      "target": "industry_007",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。销售是批发零售业的生命线，销售团队主管作为一线销售团队的管理者，直接承担着业绩目标和团队管理双重职责，是行业的核心岗位。",
+        "lifecycle_stage": "**成熟期**。无论商业模式如何演变，销售团队及其管理者的核心地位不变，该岗位长期处于成熟和高需求阶段。",
+        "geographic_impact": "岗位需求遍布全国，与商业网点和消费市场的分布一致，在一二线城市更为集中。",
+        "policy_impact": "促进消费升级的政策，鼓励零售业提供更高质量的商品和服务，这对销售团队主管的团队培训和客户服务管理能力提出了更高要求。",
+        "competition_impact": "零售市场竞争异常激烈，线上线下渠道相互挤压。这要求销售团队主管不仅要具备强大的销售管理能力，还要能通过有效的培训、激励和绩效管理，打造一支高绩效的销售团队。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_030_industry_007",
+      "source": "job_030",
+      "target": "industry_007",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。零售业是劳动密集型产业，门店作为基本运营单元，人员招聘、排班、培训、员工关系等日常HR事务繁重，对门店HR或承担HR职能的管理者需求量大。",
+        "lifecycle_stage": "**成长期到成熟期**。在连锁零售企业中，区域或门店HR的设置已较成熟。随着管理精细化，该岗位职责更聚焦于一线员工的激励和效能提升。",
+        "geographic_impact": "岗位需求与零售企业的门店分布一致，遍布全国各大中小城市。",
+        "policy_impact": "支持传统零售企业数字化转型的政策，要求门店人员学习使用新的收银、营销和库存管理系统，增加了门店HR在培训方面的职责。",
+        "competition_impact": "零售业一线员工流动性高、薪资水平相对较低，对门店HR的快速招聘能力、员工关系处理能力和非物质激励能力是巨大考验。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_045_industry_007",
+      "source": "job_045",
+      "target": "industry_007",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。为提升服务质量和销售业绩，连锁零售企业对一线员工的标准化服务流程、产品知识和销售技巧培训有持续性需求。",
+        "lifecycle_stage": "**成长期**。在新零售背景下，线上线下融合要求员工具备更多元的技能，对培训的内容和形式都提出了更高要求，促进了该岗位的发展。",
+        "geographic_impact": "岗位主要集中在大型连锁零售企业的总部或区域总部，负责体系化的培训课程开发和实施。",
+        "policy_impact": "“加强消费者权益保护”的政策环境，要求企业加强对员工在合规销售、客户服务方面的培训，以避免服务纠纷。",
+        "competition_impact": "激烈的服务和体验竞争，使得标准化的、高质量的客户服务成为零售企业的核心竞争力之一。这直接提升了零售培训专员在构建培训体系、提升一线员工服务能力方面的重要性。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_015_industry_007",
+      "source": "job_015",
+      "target": "industry_007",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。对于大型零售集团，特别是拥有自有品牌和复杂采购网络的企业（如大型商超），供应链管理是其核心竞争力，需要专业的供应链HR来支持。",
+        "lifecycle_stage": "**成长期**。随着新零售对供应链快速反应能力要求的提升，零售企业越来越重视供应链人才的建设，专业的供应链HR岗位应运而生并快速发展。",
+        "geographic_impact": "岗位需求主要集中在大型零售企业总部所在地，如北京、上海、深圳、杭州等。",
+        "policy_impact": "支持传统零售企业数字化转型的政策，也包含了对其供应链进行数字化改造的支持，这会带动对相关管理和HR人才的需求。",
+        "competition_impact": "零售业的竞争 increasingly relies on supply chain efficiency to control costs and ensure product availability. This requires the Supply Chain HR to effectively recruit, train, and retain talent in procurement, logistics, and inventory management.",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_002_industry_007",
+      "source": "job_002",
+      "target": "industry_007",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。作为劳动密集型行业，批发零售业拥有大量员工，基础的人事管理工作（入离职、合同、社保、薪资核算）非常繁重，对人力资源专员的需求量很大。",
+        "lifecycle_stage": "**成熟期**。该岗位是所有零售企业HR部门的基础配置，负责执行层面的人事工作，需求稳定。",
+        "geographic_impact": "岗位广泛分布于全国，与零售企业的总部、区域公司和大型门店的分布一致。",
+        "policy_impact": "“加强消费者权益保护”和劳动法规的日益完善，要求HR专员在处理劳动合同、解决劳动争议方面具备更专业的知识。",
+        "competition_impact": "行业一线员工流动性大，导致人力资源专员需要频繁办理入离职手续。同时，复杂的排班和工时计算也加大了薪酬核算等工作的复杂性。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_017_industry_008",
+      "source": "job_017",
+      "target": "industry_008",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。该行业的核心是研发活动，研发团队HR作为服务和支持研发团队的专属HR，负责人才规划、招聘、激励和发展，是确保创新活动顺利进行的关键。",
+        "lifecycle_stage": "**成长期**。随着对科技创新的日益重视，如何有效管理和激励知识型员工成为核心课题，推动了研发团队HR这一专业岗位的快速发展和深化。",
+        "geographic_impact": "岗位高度集中在北京中关村、上海张江、深圳南山等国家级科技创新中心和高新技术产业开发区。",
+        "policy_impact": "国家“创新驱动发展战略”和“推动科技成果转化”等政策，直接推动了研发活动的扩张，并对如何激励科研人员提出了要求（如股权激励），强化了研发团队HR的重要性。",
+        "competition_impact": "行业的核心竞争是人才和创新能力的竞争。这要求研发团队HR必须深刻理解科研工作的特点，并设计出能够真正激励创新的绩效和薪酬体系（如延迟满足、长期激励）。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_020_industry_008",
+      "source": "job_020",
+      "target": "industry_008",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。科研院所和高校是本行业的重要组成部分，其人力资源管理具有特殊性（如编制、职称、科研评价），需要专业的HR来负责。",
+        "lifecycle_stage": "**成熟期**。科研机构的人事管理部门历史悠久，岗位成熟。当前正向更现代的人力资源管理模式转型，关注点从人事管理转向人才发展和创新激励。",
+        "geographic_impact": "岗位需求与国家级科研院所和重点大学的分布一致，北京、上海、南京、武汉、合肥等科教重镇是主要聚集地。",
+        "policy_impact": "国家“完善科技评价体系”和“激发科研人员创新活力”的政策，是科研机构HR当前工作的核心指导方针，推动其改革绩效和薪酬管理体系。",
+        "competition_impact": "科研机构面临着与高科技企业争夺顶尖人才的竞争。这要求科研机构HR在遵循国家政策的前提下，创新引才、用才、留才的机制，提升机构的人才吸引力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_044_industry_008",
+      "source": "job_044",
+      "target": "industry_008",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。该行业的许多工作是以项目制方式开展的，项目管理专员负责项目的计划、执行和资源协调，其中也包含了对项目团队的人员管理职责。",
+        "lifecycle_stage": "**成长期**。随着科研项目规模增大、复杂度提高，对专业的项目管理人才需求日益增长，其在团队管理和资源协调中的作用愈发重要。",
+        "geographic_impact": "岗位需求与科研机构和高新技术企业的分布一致，集中在北京、上海、深圳等地的科技园区。",
+        "policy_impact": "国家加大科技投入，意味着科研项目的数量和资金量都在增加，直接创造了对项目管理专员的增量需求。",
+        "competition_impact": "跨学科研究和技术融合的趋势，使得科研项目团队的人员构成更加多元化，对项目管理专员的沟通、协调和团队整合能力提出了更高要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_006_industry_008",
+      "source": "job_006",
+      "target": "industry_008",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。招聘高水平的科研人员和技术专家是本行业的生存和发展之本，专业的招聘人员必不可少。",
+        "lifecycle_stage": "**成熟期**。对于高新技术企业和科研机构，人才引进一直是核心工作，技术招聘岗位成熟且需求持续。",
+        "geographic_impact": "岗位需求高度集中于北京、上海、深圳等地的科技创新集群，因为这些地方是全球科技人才的汇集地。",
+        "policy_impact": "“创新驱动发展战略”引发了全国性的科技人才竞争，各地纷纷出台人才引进政策，这为技术招聘专员的工作提供了政策支持，也增加了其工作的复杂性。",
+        "competition_impact": "行业内对顶尖科学家的争夺堪称白热化。这要求技术招聘专员不仅具备招聘技巧，还要有深厚的行业理解、广泛的人脉网络和优秀的科学家沟通能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_027_industry_009",
+      "source": "job_027",
+      "target": "industry_009",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。该行业多为大型国有企业，组织结构庞大，人员管理规范，需要体系化的HR团队来负责规划、招聘、培训、薪酬等全模块工作。",
+        "lifecycle_stage": "**成熟期**。作为关系国计民生的基础性产业，其企业管理和HR体系都非常成熟，岗位需求稳定。",
+        "geographic_impact": "岗位主要分布在能源大省（如山西、内蒙古）的能源集团总部，以及各省市的电力、燃气、水务公司。",
+        "policy_impact": "“能源结构调整”、“清洁能源发展”等政策，要求HR组织开展相关的转型培训，并引进新能源领域的人才。",
+        "competition_impact": "行业具有自然垄断属性，传统业务竞争较弱，HR工作重心在于内部管理的规范性和稳定性。但在新能源等新兴领域，也面临着人才和技术的竞争。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_042_industry_009",
+      "source": "job_042",
+      "target": "industry_009",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。电力工程师是电力生产和供应领域的核心技术岗位，直接负责电力系统的运行、维护和规划，是行业不可或缺的主力军。报告中将其赋予了HR管理职能，体现技术专家走向管理的趋势。",
+        "lifecycle_stage": "**成熟期**。电力工程师是电力行业的经典核心岗位，需求长期稳定。",
+        "geographic_impact": "岗位需求遍布全国，与电网和发电厂的分布一致。",
+        "policy_impact": "“智能电网”和“清洁能源”等技术发展趋势，要求电力工程师不断学习新技术，也为其职业发展开辟了新方向。",
+        "competition_impact": "在传统电力领域，岗位稳定性高。在新兴的清洁能源和智能电网领域，也存在一定的技术竞争，要求工程师具备创新和解决复杂问题的能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_049_industry_009",
+      "source": "job_049",
+      "target": "industry_009",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。负责燃气管网、设备的安全运行和维护，是保障城市燃气供应安全的关键技术岗位。报告同样赋予其HR管理职能。",
+        "lifecycle_stage": "**成熟期**。作为城市公用事业的核心技术岗位，需求稳定。",
+        "geographic_impact": "岗位需求遍布所有通燃气的城市，主要隶属于地方燃气公司。",
+        "policy_impact": "能源安全和生产安全是行业的最高准则，相关政策法规对燃气技术专员的操作规范和安全意识有严格要求。",
+        "competition_impact": "行业具有区域专营性，外部竞争较小，工作重点在于保障安全、稳定的供应和优质的客户服务。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_011_industry_010",
+      "source": "job_011",
+      "target": "industry_010",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。房地产业是人才、资金密集型行业，项目开发周期中的人力资源规划、核心人才招聘（投资、设计、营销、工程）、薪酬激励设计等工作至关重要，对专业HR需求高。",
+        "lifecycle_stage": "**成熟期**。房地产行业经过多年高速发展，其HR管理模式，特别是围绕项目周期和营销节点的HR实践，已经非常成熟。当前进入调整期，对HR的精细化管理能力要求更高。",
+        "geographic_impact": "岗位主要集中在北京、上海、广州、深圳等一线城市和区域中心城市的房地产企业总部。",
+        "policy_impact": "“房住不炒”的调控政策深刻改变了行业发展逻辑，要求地产HR在人力资源规划、人员结构优化和成本控制方面更具前瞻性和应变能力。",
+        "competition_impact": "行业从增量扩张转向存量运营和提质增效，竞争加剧。这要求地产HR推动组织变革，并设计更能适应市场变化的绩效和激励体系。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_009_industry_010",
+      "source": "job_009",
+      "target": "industry_010",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。房地产销售是实现公司回款、保障现金流的命脉环节。销售经理作为销售团队的领导者，直接对销售业绩负责，是行业绝对的核心岗位。",
+        "lifecycle_stage": "**成熟期**。房地产销售经理是行业最重要、最高薪的职业路径之一，岗位成熟，需求与市场景气度直接挂钩。",
+        "geographic_impact": "岗位需求与房地产项目的分布一致，遍布全国，尤其是在新楼盘集中的城市和区域。",
+        "policy_impact": "房地产市场调控政策（如限购、限贷）直接影响销售难度，对销售经理的市场判断能力、营销创新能力和团队抗压能力提出了更高要求。",
+        "competition_impact": "市场竞争激烈，客户对产品和服务的品质要求越来越高。销售经理必须通过有效的团队管理、培训和激励，打造一支既专业又有战斗力的销售铁军，以在竞争中胜出。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_028_industry_010",
+      "source": "job_028",
+      "target": "industry_010",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。房地产开发以项目制为核心，地产项目HR作为派驻到项目一线的HR，负责项目团队的组建、管理和激励，对保障项目顺利推进至关重要。",
+        "lifecycle_stage": "**成长期**。随着房地产企业管理精细化的要求，项目HR作为连接集团总部和一线项目的桥梁，其专业价值日益凸显，正从行政兼任向专业岗位发展。",
+        "geographic_impact": "岗位需求跟随房地产开发项目，广泛分布于全国各地，工作地点通常在项目现场。",
+        "policy_impact": "房地产行业进入调整期，项目开发的利润空间被压缩，对项目的人力成本控制和人效提升要求更高，增加了项目HR的工作挑战。",
+        "competition_impact": "项目团队通常由来自不同部门和单位的人员组成，关系复杂。项目HR需要具备出色的沟通协调能力和现场问题解决能力，以营造高效的团队合作氛围。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_010_industry_011",
+      "source": "job_010",
+      "target": "industry_011",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。学校（尤其是民办学校和教育集团）作为知识密集型组织，教师的招聘、培训、绩效评价和薪酬管理是其核心管理活动，对专业HR需求高。",
+        "lifecycle_stage": "**成熟期**。在现代学校管理中，人力资源部门是标准配置。在“双减”政策后，其工作重点向教师专业发展和合规管理转移。",
+        "geographic_impact": "岗位需求与优质教育资源分布一致，集中在北京、上海等一线城市以及各省会城市的优质民办学校和大型教育集团。",
+        "policy_impact": "“双减”政策对K12教育机构的人力资源管理产生了颠覆性影响，要求HR处理大规模的人员优化和转型。同时，支持素质教育、职业教育的政策则开辟了新的HR管理领域。",
+        "competition_impact": "行业竞争从过去的营销获客，转向教学质量和师资力量的竞争。这要求学校HR必须建立起有效的教师招聘、培养和激励体系，以吸引和留住优秀教师。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_018_industry_011",
+      "source": "job_018",
+      "target": "industry_011",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**非常高**。培训师本身就是教育培训行业的核心产品和服务提供者，无论是企业内训师还是面向市场的职业培训师，都是行业的主体从业人员。",
+        "lifecycle_stage": "**成熟期**。培训师是教育行业最核心、最成熟的职业之一。随着终身学习理念的普及和新技能需求的出现，市场需求长期旺盛。",
+        "geographic_impact": "岗位广泛分布于全国，企业内训师集中在总部，市场化培训师则根据其专业领域（如IT、管理）和客户群体进行分布。",
+        "policy_impact": "支持职业教育发展的政策，直接利好了职业技能领域的培训师，市场需求扩大。对学科类培训的限制，则导致了相关领域培训师的转型。",
+        "competition_impact": "教育培训市场竞争激烈，对培训师的专业能力、授课技巧和课程效果要求极高。名师效应显著，优秀的培训师是机构的核心竞争力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**非常高**"
+      }
+    },
+    {
+      "id": "link_job_021_industry_011",
+      "source": "job_021",
+      "target": "industry_011",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。师资力量是教育机构的核心竞争力，招聘到优秀的教师是机构发展的首要任务。因此，专业的教师招聘专员至关重要。",
+        "lifecycle_stage": "**成熟期**。教师招聘是所有学校和教育机构持续性的核心工作，岗位成熟，需求稳定。",
+        "geographic_impact": "岗位需求与教育机构的分布一致，集中在教育资源丰富的一线城市和区域中心城市。",
+        "policy_impact": "“双减”政策后，素质教育、STEAM教育等领域的教师需求增加，对招聘专员识别多元化教学能力的要求提高。",
+        "competition_impact": "优秀教师是稀缺资源，各机构间的人才竞争激烈。这要求教师招聘专员必须拥有创新的招聘渠道，并能设计出有吸引力的面试和评估流程（如试讲）。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_031_industry_011",
+      "source": "job_031",
+      "target": "industry_011",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。随着产业升级和技术变革，社会对职业技能提升的需求持续增长。职业培训师是满足这一需求的主体，市场广阔。",
+        "lifecycle_stage": "**成长期**。数字经济、人工智能等新兴领域催生了大量新的职业培训需求，使得职业培训师这一细分领域进入快速成长期。",
+        "geographic_impact": "岗位需求与产业集聚区紧密相关，如IT培训师多在北京、深圳，而先进制造培训师则可能在长三角、珠三角的工业城市需求更大。",
+        "policy_impact": "国家支持职业教育和终身学习体系建设的政策，为职业培训师行业的发展提供了强有力的政策保障和市场空间。",
+        "competition_impact": "职业培训的效果直接影响学员的就业和职业发展，因此市场竞争的核心是培训质量和效果。这要求职业培训师不仅要懂教学，还要紧跟产业发展，不断更新知识和技能。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_034_industry_011",
+      "source": "job_034",
+      "target": "industry_011",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。在升学、留学、职业规划等领域，信息不对称催生了大量的咨询需求。教育咨询师是帮助客户做出重要教育决策的关键角色。",
+        "lifecycle_stage": "**成长期**。随着家庭对教育投资的日益重视和决策的复杂化，专业的教育咨询服务市场正在快速成长。",
+        "geographic_impact": "岗位需求主要集中在教育资源和高收入家庭集中的一二线城市。",
+        "policy_impact": "留学政策、高考改革等宏观教育政策的变化，直接影响咨询内容和市场需求，要求咨询师必须保持对政策的高度敏感性。",
+        "competition_impact": "市场参与者众多，但服务质量良莠不齐，品牌和口碑是核心竞争力。这要求教育咨询师具备极高的专业性、责任心和良好的沟通能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_024_industry_012",
+      "source": "job_024",
+      "target": "industry_012",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**稳定**。该领域的人力资源管理以“人事管理”为主，遵循国家统一的政策和编制，岗位需求不随市场波动，具有高度的稳定性。",
+        "lifecycle_stage": "**成熟期**。政府的人事管理体系非常成熟和规范。当前正在向现代人力资源管理理念借鉴和转型，如引入绩效考核等。",
+        "geographic_impact": "岗位按行政区划设置，遍布全国各级政府部门。中央和国家级部门的岗位集中在北京。",
+        "policy_impact": "深化“放管服”改革、加强公务员队伍建设等政策，是该岗位工作的宏观指引，推动其工作方式向服务型、效能型转变。",
+        "competition_impact": "非市场化竞争。工作核心是严格执行国家关于公务员管理的各项法律法规，确保人事管理的公平、公正、公开。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**稳定**"
+      }
+    },
+    {
+      "id": "link_job_025_industry_012",
+      "source": "job_025",
+      "target": "industry_012",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**稳定**。与政府部门类似，事业单位的人事管理也遵循国家统一政策，岗位需求稳定，不受市场周期影响。",
+        "lifecycle_stage": "**成熟期**。事业单位人事管理体系成熟。当前改革的重点在于推行岗位管理、聘用制和绩效工资，为HR工作带来新的内容和挑战。",
+        "geographic_impact": "岗位按层级和地域分布于全国各级各类事业单位中（如学校、医院、科研院所）。",
+        "policy_impact": "事业单位分类改革、深化职称制度改革等政策，是事业单位HR当前工作的核心内容，要求其具备更强的改革执行和政策解读能力。",
+        "competition_impact": "内部竞争主要体现在职称评定、岗位晋升等方面。HR需要根据国家和单位的规定，组织和执行相关的评定和选拔工作，确保过程的合规性和公平性。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**稳定**"
+      }
+    },
+    {
+      "id": "link_job_039_industry_012",
+      "source": "job_039",
+      "target": "industry_012",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。随着社会组织的快速发展，其内部管理也日益专业化，对专职HR的需求随之产生，但总体规模和薪酬水平低于企业。",
+        "lifecycle_stage": "**成长期**。社会组织的HR管理尚处于发展初期，正从行政兼任向专业化岗位过渡，未来发展空间较大。",
+        "geographic_impact": "岗位主要集中在北京、上海、广州、深圳等社会组织和基金会较为活跃的一线城市。",
+        "policy_impact": "国家“推动社会组织健康发展，激发社会活力”的政策，为社会组织的成长创造了条件，也间接催生了对专业管理人才（包括HR）的需求。",
+        "competition_impact": "社会组织多为非营利性质，薪酬福利的市场竞争力有限。这要求HR在招聘时更侧重于候选人的价值观和使命感，并在激励上更多地运用非物质激励手段。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_029_industry_013",
+      "source": "job_029",
+      "target": "industry_013",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。采矿业是资本和劳动密集型产业，大型矿山企业需要专业的HR团队来负责人事管理，特别是安全生产培训和复杂的员工关系。",
+        "lifecycle_stage": "**成熟期**。大型矿业集团的HR管理体系已相当成熟，工作重点围绕安全、稳定和合规展开。",
+        "geographic_impact": "岗位集中在山西、内蒙古、陕西等矿产资源丰富的省份的矿业集团总部或大型矿区。",
+        "policy_impact": "“加强矿产资源管理”、“推动绿色矿山建设”、“加强安全生产监管”是影响该岗位最重要的三项政策，要求HR工作必须将安全与环保放在首位。",
+        "competition_impact": "行业具有资源垄断性，但安全生产压力巨大。HR的核心挑战在于通过严格的培训和管理，建立深入人心的安全文化，并处理好矿区特殊的、复杂的劳工关系。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_043_industry_013",
+      "source": "job_043",
+      "target": "industry_013",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。采矿工程师是保证矿山进行科学、安全、高效开采的核心技术人才。报告中将其赋予了HR管理职能，体现了技术管理岗位的复合化趋势。",
+        "lifecycle_stage": "**成熟期**。采矿工程师是行业的传统核心岗位，需求稳定。随着智慧矿山技术发展，对工程师的技能要求也在更新。",
+        "geographic_impact": "岗位需求与矿产资源地理分布完全一致，工作地点多在偏远矿区。",
+        "policy_impact": "“智慧矿山”和“绿色矿山”的技术发展趋势，要求采矿工程师掌握自动化、智能化和环保开采的新技术，也为其职业发展提供了新的方向。",
+        "competition_impact": "安全生产是采矿业的生命线，对采矿工程师的专业能力、责任心和现场管理能力是极大的考验。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_051_industry_013",
+      "source": "job_051",
+      "target": "industry_013",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。地质勘探是采矿业的先导环节，负责寻找和评估矿产资源，是行业发展的源头，对专业人才需求稳定。报告同样赋予其团队管理的HR职能。",
+        "lifecycle_stage": "**成熟期**。地质勘探是采矿业不可或缺的传统核心岗位。",
+        "geographic_impact": "岗位需求与地质构造和矿产资源分布相关，工作地点通常在野外，环境艰苦。",
+        "policy_impact": "国家对矿产资源的管理和战略储备政策，影响着地质勘探活动的方向和投入力度。",
+        "competition_impact": "该岗位对从业者的专业技术能力、身体素质和适应野外工作的能力要求极高。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_002_industry_014",
+      "source": "job_002",
+      "target": "industry_014",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。本行业包含了大量中小型专业服务公司（咨询、法律、会计等），这些公司需要人力资源专员来处理日常人事事务。",
+        "lifecycle_stage": "**成熟期**。作为企业的基础职能岗位，需求稳定。",
+        "geographic_impact": "岗位高度集中在北京、上海、广州、深圳等现代服务业发达的一线城市。",
+        "policy_impact": "国家促进服务业开放发展和支持中小企业发展的政策，有助于扩大本行业的市场空间，从而间接增加对HR等支持性岗位的需求。",
+        "competition_impact": "行业内知识型员工占比较高，他们对职业发展和工作满意度有更高要求，这对人力资源专员在员工关系和文化建设方面的工作提出了挑战。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_044_industry_014",
+      "source": "job_044",
+      "target": "industry_014",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。在咨询、市场研究等项目制的商务服务中，项目管理专员是确保项目按时、按质交付的关键角色，负责协调资源和管理团队。",
+        "lifecycle_stage": "**成长期**。随着客户对解决方案的要求越来越综合化，商务服务项目的复杂度提高，对专业项目管理岗位的需求日益增长。",
+        "geographic_impact": "岗位主要集中在一线城市的中央商务区，这些地方聚集了大量的专业服务机构。",
+        "policy_impact": "行业数字化、平台化的趋势，要求项目管理专员能够熟练运用各类项目管理和协同办公软件，提升项目管理效率。",
+        "competition_impact": "专业服务行业的竞争核心是人才和知识。项目管理专员需要具备出色的沟通协调能力，以整合不同专业背景的顾问或专家，形成合力，为客户提供高质量的服务。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_035_industry_015",
+      "source": "job_035",
+      "target": "industry_015",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中到高**。酒店业是劳动密集型产业，员工数量多，管理链条长，对负责招聘、培训、员工关系的HR有持续性需求，尤其在连锁酒店集团。",
+        "lifecycle_stage": "**成熟期**。酒店HR是行业的成熟岗位，管理模式和工作内容相对标准化。",
+        "geographic_impact": "岗位需求与旅游业发展水平正相关，集中在一线城市和重点旅游城市的星级酒店和酒店管理集团。",
+        "policy_impact": "促进旅游业发展的政策会带动酒店业景气度，从而增加HR岗位需求。加强食品安全和卫生监管，则要求HR加强相关培训。",
+        "competition_impact": "行业竞争激烈，服务质量是核心竞争力。HR需通过有效的培训提升员工服务水平。同时，一线员工流动性大，给招聘和员工关系管理带来持续挑战。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中到高**"
+      }
+    },
+    {
+      "id": "link_job_038_industry_015",
+      "source": "job_038",
+      "target": "industry_015",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。主要存在于大型连锁餐饮集团，负责区域或门店的人员管理。对于绝大多数中小型餐饮店，该职能由店长兼任。",
+        "lifecycle_stage": "**成长期**。随着餐饮业连锁化、品牌化趋势的加强，对标准化的门店人力资源管理需求增加，推动了该专业岗位的设立和发展。",
+        "geographic_impact": "岗位需求与大型连锁餐饮品牌的门店扩张区域一致，主要在一二线城市。",
+        "policy_impact": "加强食品安全监管的政策，要求餐饮HR必须将安全操作培训作为员工培训的重中之重。",
+        "competition_impact": "餐饮业竞争极为激烈，人员流动性极高是最大挑战。HR的核心工作在于如何快速、低成本地招聘到合格员工，并通过有效的培训和激励降低流失率。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_050_industry_015",
+      "source": "job_050",
+      "target": "industry_015",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。主要存在于大型连锁餐饮企业，负责对一线员工进行服务流程、操作标准、企业文化等方面的标准化培训，以保证品牌服务质量的一致性。",
+        "lifecycle_stage": "**成长期**。餐饮连锁化、标准化的趋势是该岗位发展的核心驱动力。为保证各分店服务水平统一，对体系化培训的需求日益增长。",
+        "geographic_impact": "岗位主要在大型连锁餐饮企业的总部或区域培训中心。",
+        "policy_impact": "“加强食品安全监管”的政策，使得安全操作培训成为餐饮培训专员的核心职责之一。",
+        "competition_impact": "品牌餐饮的竞争关键在于标准化的产品和服务体验。餐饮培训专员通过有效的培训，确保各项标准在一线得到严格执行，是企业维持竞争力的重要环节。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_032_industry_016",
+      "source": "job_032",
+      "target": "industry_016",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。环保产业是政策和技术双驱动的行业，随着产业规模的扩大和企业数量的增多，对专业HR的需求正在稳步增长。",
+        "lifecycle_stage": "**成长期**。随着国家生态文明建设的深入，环保产业进入快速发展通道，对人才的需求和管理的专业化要求都在提升，HR岗位随之进入成长期。",
+        "geographic_impact": "岗位需求集中在环保企业和机构聚集的城市，如北京、上海、杭州、深圳，以及环保产业园区所在地。",
+        "policy_impact": "“推进生态文明建设，加强环境保护和治理”的国家战略，是环保产业发展的根本动力，也为环保HR创造了持续的岗位需求。",
+        "competition_impact": "环保行业的技术和政策更新快，对专业技术人才依赖度高。HR需要具备识别和招聘环保工程师、监测人员等专业人才的能力，并建立能留住核心技术人才的激励机制。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_054_industry_016",
+      "source": "job_054",
+      "target": "industry_016",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。环境监测是环保工作的基础，对专业监测人员有持续需求。报告将其赋予了团队管理的HR职能，体现了技术走向管理的复合趋势。",
+        "lifecycle_stage": "**成长期**。随着环保标准的日益严格和监测网络的不断完善，“智慧环保”技术的应用，监测岗位的重要性在提升，技能要求也在演进。",
+        "geographic_impact": "岗位分布于全国各地的环境监测站、环保企业和第三方检测机构。",
+        "policy_impact": "越来越严格的环保法规和排放标准，是环境监测工作量的直接来源，也对监测人员的专业能力和责任心提出了更高要求。",
+        "competition_impact": "第三方检测市场的开放引入了竞争。这要求环境监测团队不仅要技术过硬，还要关注服务效率和客户满意度。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_057_industry_016",
+      "source": "job_057",
+      "target": "industry_016",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。负责城市公共设施（如公园、管网、环卫）的运营和维护管理，其中包含了对一线作业人员的管理。",
+        "lifecycle_stage": "**成熟期**。作为城市管理的基础组成部分，该岗位需求稳定。随着智慧城市的建设，其管理方式和技能要求正在更新。",
+        "geographic_impact": "岗位遍布全国各城市的市政、园林、环卫等公用事业管理单位或外包服务公司。",
+        "policy_impact": "“推动城市公共设施建设和管理创新”的政策，引导该岗位的工作从传统的人力密集型管理，向技术化、智能化的管理模式转变。",
+        "competition_impact": "许多城市的公共设施管理服务正在推向市场化，引入了竞争机制，这对管理专员在成本控制、服务质量和人员效率方面的管理能力提出了更高要求。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_026_industry_017",
+      "source": "job_026",
+      "target": "industry_017",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。文娱行业核心是创意人才，其管理模式与传统行业差异大。随着行业工业化水平的提升，对懂得如何管理创意人才的专业HR需求在增长。",
+        "lifecycle_stage": "**成长期**。文娱行业的HR管理正从作坊式的“经纪人”模式向更体系化、专业化的方向发展，HR岗位随之进入成长期。",
+        "geographic_impact": "岗位高度集中在北京、上海等文化中心城市，这些地方聚集了大量的影视、游戏、演艺公司。",
+        "policy_impact": "国家“促进文化产业和体育产业发展”的政策为行业发展提供了良好环境。同时“加强文化市场监管”也要求HR在艺人行为、内容审核等方面做好合规管理。",
+        "competition_impact": "行业竞争的核心是对头部IP和顶尖创意人才的争夺。HR需要设计出更灵活、更能激发创造力的绩效和激励体系，并建立开放、包容的组织文化。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_033_industry_017",
+      "source": "job_033",
+      "target": "industry_017",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高（相对行业规模）**。艺人是文娱产业链的核心，艺人经纪作为围绕艺人提供全面服务的管理者，是行业内最核心、最特殊的岗位之一。",
+        "lifecycle_stage": "**成熟期**。艺人经纪模式是文娱行业的经典运作模式，已非常成熟。",
+        "geographic_impact": "岗位高度集中在北京、上海等拥有完善演艺产业链和媒体资源的城市。",
+        "policy_impact": "文化市场监管政策对艺人的公众形象和行为规范有严格要求，增加了经纪人在艺人管理和危机公关方面的风险和责任。",
+        "competition_impact": "艺人之间的竞争，以及经纪公司之间对优质艺人的争夺异常激烈。这要求艺人经纪具备强大的资源整合能力、职业规划能力、商务谈判能力和人际沟通能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高（相对行业规模）**"
+      }
+    },
+    {
+      "id": "link_job_046_industry_017",
+      "source": "job_046",
+      "target": "industry_017",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**高**。文化、体育、娱乐活动的举办是本行业的主要业务形态，活动策划专员是实现这些活动的核心执行者，需求量大。报告将其赋予了团队管理的HR职能。",
+        "lifecycle_stage": "**成长期**。随着线下体验经济的复苏和发展，各类文化节、音乐节、体育赛事、商业演出的需求增加，活动策划岗位进入快速成长期。",
+        "geographic_impact": "岗位需求集中在文化活动频繁的一二线城市。",
+        "policy_impact": "国家支持文化体育产业发展的政策，为举办各类活动创造了有利条件。",
+        "competition_impact": "市场竞争激烈，活动的创意、体验和商业回报是成功的关键。这要求活动策划专员不仅要有创意，还要有强大的执行力、资源协调能力和团队管理能力。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**高**"
+      }
+    },
+    {
+      "id": "link_job_037_industry_018",
+      "source": "job_037",
+      "target": "industry_018",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**低到中**。传统农业领域HR管理不成体系。但在现代农业龙头企业和产业化公司中，随着规模扩大和管理规范化，开始产生对专业HR的需求。",
+        "lifecycle_stage": "**导入期到成长期**。对于整个行业来说，专业HR管理尚处导入期。但在头部企业，该岗位正进入成长期。",
+        "geographic_impact": "岗位主要分布在农业产业化程度较高的地区，如山东、河南等农业大省的龙头企业总部。",
+        "policy_impact": "“乡村振兴”战略和“推动农业农村现代化”的国策，是推动农业企业向现代企业管理模式转型、进而产生HR岗位需求的根本动力。",
+        "competition_impact": "农业生产受自然和市场周期影响大，人才吸引力相对较弱。HR面临的挑战是如何在薪酬水平受限的情况下，吸引和保留农业技术和管理人才，并设计符合农业生产特点的绩效激励方案。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**低到中**"
+      }
+    },
+    {
+      "id": "link_job_048_industry_018",
+      "source": "job_048",
+      "target": "industry_018",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。在规模化养殖企业中，养殖专家是核心技术骨干。报告将其赋予了团队管理和培训的HR职能，体现了技术人员的管理转型。",
+        "lifecycle_stage": "**成熟期**。养殖专家的技术岗位本身是成熟的。其向管理角色的转变，则处于成长期。",
+        "geographic_impact": "岗位需求与规模化养殖基地分布一致，可能远离城市。",
+        "policy_impact": "农业支持保护政策和对食品安全的重视，提升了科学养殖的重要性，也对养殖专家的专业能力和管理能力提出了更高要求。",
+        "competition_impact": "养殖业面临疫病风险和市场价格波动的双重压力。这要求养殖专家不仅要技术过硬，还要能有效管理团队，控制成本，确保生产安全。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_055_industry_018",
+      "source": "job_055",
+      "target": "industry_018",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**中**。作为农业产业链的延伸，农产品加工是提升附加值的关键。该岗位负责生产管理，报告同样赋予其HR职能。",
+        "lifecycle_stage": "**成长期**。随着消费者对精深加工农产品的需求增加，农产品加工业快速发展，对既懂技术又懂管理的复合型人才需求增长。",
+        "geographic_impact": "岗位需求集中在特色农产品产业集群所在地，如山东寿光（蔬菜加工）、赣南（脐橙加工）等。",
+        "policy_impact": "推动农业科技创新和产业化发展的政策，鼓励农产品加工业发展，为该岗位创造了需求。",
+        "competition_impact": "农产品加工企业的竞争在于品牌、质量和渠道。这要求管理者能通过有效的现场管理和人员激励，保证产品质量和生产效率。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**中**"
+      }
+    },
+    {
+      "id": "link_job_053_industry_019",
+      "source": "job_053",
+      "target": "industry_019",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**低**。家政行业以中介平台和小型公司为主，管理较为松散，专职HR岗位稀少，多由管理者兼任。",
+        "lifecycle_stage": "**导入期**。随着大型家政平台的出现和员工制家政公司的探索，专业的HR管理模式开始被引入，岗位处于萌芽阶段。",
+        "geographic_impact": "岗位需求极少，可能存在于少数大型家政平台的总部所在地，如一线城市。",
+        "policy_impact": "国家推动服务业规范化、标准化的政策，可能在未来催生对专业HR的需求，以建立更规范的招聘、培训和评价体系。",
+        "competition_impact": "行业面临从业人员技能水平不一、服务质量难以标准化、员工归属感弱等挑战。HR需要探索如何对非标准化的服务人员进行有效的培训和管理。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**低**"
+      }
+    },
+    {
+      "id": "link_job_056_industry_019",
+      "source": "job_056",
+      "target": "industry_019",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**低**。与家政行业类似，维修服务业也高度分散，以小微企业和个体户为主，专职HR岗位罕见。",
+        "lifecycle_stage": "**导入期**。在一些连锁维修品牌或大型O2O维修平台中，可能会设立HR岗位，但整体上仍处于起步阶段。",
+        "geographic_impact": "岗位需求极少，可能存在于连锁品牌总部或平台型企业总部。",
+        "policy_impact": "支持传统服务业数字化转型的政策，有助于平台型维修企业的成长，进而可能在未来产生对HR的需求。",
+        "competition_impact": "行业核心是蓝领技术工人的管理。HR面临的挑战是如何招聘和培训合格的技术工人，并设计出能体现其技术价值的计件式或按单提成的薪酬激励方案。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**低**"
+      }
+    },
+    {
+      "id": "link_job_058_industry_019",
+      "source": "job_058",
+      "target": "industry_019",
+      "type": "belongs_to",
+      "relationship_info": {
+        "demand_density": "**低到中**。社区服务多由街道、居委会或社工组织承担，其人员管理接近于事业单位或社会组织，但报告将其赋予了更市场化的HR管理职能。",
+        "lifecycle_stage": "**成长期**。随着政府购买服务和社区运营的专业化，对能够进行人员管理、活动组织、绩效评价的社区服务管理者的需求在增加。",
+        "geographic_impact": "岗位遍布于全国各城市的社区服务中心。",
+        "policy_impact": "国家推动社会治理重心下移和激发社会活力的政策，为社区服务的发展和专业化提供了空间。",
+        "competition_impact": "社区服务工作繁杂，薪酬待遇普遍不高，对从业者的奉献精神和沟通协调能力要求高。HR管理需更多依赖使命感驱动和非物质激励。",
+        "source_quote": ""
+      },
+      "display_info": {
+        "color": "#8b5cf6",
+        "width": 2,
+        "style": "solid",
+        "label": "**低到中**"
+      }
+    }
+  ]
+}
